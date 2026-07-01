@@ -1,0 +1,1367 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "screen",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "X": 1,
+            "Y": -1,
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 252,
+              "Green": 250,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "Width": 800,
+            "Height": 60,
+            "Color": {
+              "Red": 111,
+              "Green": 141,
+              "Blue": 247
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2_1",
+            "X": 1,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_3NVU",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2_2",
+            "X": 666,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_FI9R",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2_3",
+            "X": 533,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_5QO5",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2_4",
+            "X": 400,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_IJYY",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2_5",
+            "X": 133,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_KU1M",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_2",
+            "X": 267,
+            "Y": 15,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_E53H",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6",
+            "Y": 60,
+            "Width": 134,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_1",
+            "X": 663,
+            "Y": 60,
+            "Width": 136,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_2",
+            "X": 531,
+            "Y": 60,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_4",
+            "X": 533,
+            "Y": 120,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_3YSR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_3",
+            "X": 398,
+            "Y": 60,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_4",
+            "X": 266,
+            "Y": 60,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_5",
+            "X": 134,
+            "Y": 60,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_6",
+            "Y": 329,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_1_1",
+            "X": 662,
+            "Y": 329,
+            "Width": 137,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_2_1",
+            "X": 530,
+            "Y": 329,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_3_1",
+            "X": 397,
+            "Y": 329,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_4_1",
+            "X": 264,
+            "Y": 329,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_5_1",
+            "X": 132,
+            "Y": 329,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_7",
+            "Y": 239,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_1_2",
+            "X": 662,
+            "Y": 239,
+            "Width": 137,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_2_2",
+            "X": 531,
+            "Y": 239,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_3_2",
+            "X": 398,
+            "Y": 239,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_4_2",
+            "X": 266,
+            "Y": 239,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_5_2",
+            "X": 133,
+            "Y": 239,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_8",
+            "Y": 150,
+            "Width": 134,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_1_3",
+            "X": 663,
+            "Y": 150,
+            "Width": 136,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_2_3",
+            "X": 531,
+            "Y": 150,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_3_3",
+            "X": 398,
+            "Y": 150,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_4_3",
+            "X": 266,
+            "Y": 150,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtFreqRow1",
+            "X": 134,
+            "Y": 60,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_90LK",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_NLD4",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_5",
+            "X": 135,
+            "Y": 120,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_FZ6L",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_5_1",
+            "X": 134,
+            "Y": 388,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_KYJW",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_5_2",
+            "X": 134,
+            "Y": 300,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_X37L",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtFreqRow3",
+            "X": 134,
+            "Y": 239,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_S69R",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_EZNX",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3_6_5_3",
+            "X": 134,
+            "Y": 150,
+            "Width": 133,
+            "Height": 90,
+            "Color": {
+              "Red": 161,
+              "Green": 154,
+              "Blue": 154
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_5_3",
+            "X": 133,
+            "Y": 209,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_RHW1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "NextButton",
+            "X": 691,
+            "Y": 418,
+            "Width": 110,
+            "Height": 61,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "X": 30,
+                "Y": 5,
+                "IconReleased": "__generated\\icon_theme_images_action_arrow_right_alt_50_50_CEE5ED.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 110,
+                "Height": 61,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "box4",
+            "X": 134,
+            "Width": 1,
+            "Height": 418,
+            "Color": {
+              "Red": 15,
+              "Green": 6,
+              "Blue": 6
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box4_1",
+            "X": 266,
+            "Width": 1,
+            "Height": 418,
+            "Color": {
+              "Red": 15,
+              "Green": 6,
+              "Blue": 6
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box4_2",
+            "X": 398,
+            "Width": 1,
+            "Height": 418,
+            "Color": {
+              "Red": 15,
+              "Green": 6,
+              "Blue": 6
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box4_3",
+            "X": 531,
+            "Width": 1,
+            "Height": 418,
+            "Color": {
+              "Red": 15,
+              "Green": 6,
+              "Blue": 6
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box4_4",
+            "X": 667,
+            "Width": 1,
+            "Height": 418,
+            "Color": {
+              "Red": 15,
+              "Green": 6,
+              "Blue": 6
+            }
+          },
+          {
+            "Type": "Circle",
+            "Name": "circleStatusRow1",
+            "X": 759,
+            "Y": 85,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 242,
+              "Green": 10,
+              "Blue": 10
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circleStatusRow4",
+            "X": 759,
+            "Y": 354,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circle1_1_1",
+            "X": 141,
+            "Y": 429,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 242,
+              "Green": 7,
+              "Blue": 7
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circle1_1_2",
+            "X": 321,
+            "Y": 429,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 240,
+              "Green": 206,
+              "Blue": 14
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circle1_1_3",
+            "X": 501,
+            "Y": 429,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 77,
+              "Green": 235,
+              "Blue": 9
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circleStatusRow3",
+            "X": 759,
+            "Y": 264,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 12,
+              "Green": 235,
+              "Blue": 23
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "Circle",
+            "Name": "circleStatusRow2",
+            "X": 759,
+            "Y": 175,
+            "Width": 40,
+            "Height": 40,
+            "Color": {
+              "Red": 242,
+              "Green": 164,
+              "Blue": 19
+            },
+            "CenterX": 20.0,
+            "CenterY": 20.0,
+            "Radius": 15.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 361,
+            "Y": 434,
+            "Width": 140,
+            "Height": 30,
+            "TextId": "__SingleUse_WQPA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 42,
+              "Green": 224,
+              "Blue": 13
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_3",
+            "X": 1,
+            "Y": 434,
+            "Width": 140,
+            "Height": 30,
+            "TextId": "__SingleUse_AYIB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 235,
+              "Green": 12,
+              "Blue": 12
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_4",
+            "X": 181,
+            "Y": 434,
+            "Width": 140,
+            "Height": 30,
+            "TextId": "__SingleUse_TMIC",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 240,
+              "Green": 206,
+              "Blue": 12
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtAmpRow1",
+            "X": 4,
+            "Y": 75,
+            "Width": 130,
+            "Height": 60,
+            "TextId": "__SingleUse_ACTC",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_QDEJ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtAmpRow4",
+            "X": 3,
+            "Y": 344,
+            "Width": 130,
+            "Height": 60,
+            "TextId": "__SingleUse_B8ZY",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_Z1CJ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtAmpRow3",
+            "Y": 254,
+            "Width": 130,
+            "Height": 60,
+            "TextId": "__SingleUse_FXQ1",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_EWQA",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtAmpRow2",
+            "X": 3,
+            "Y": 165,
+            "Width": 130,
+            "Height": 60,
+            "TextId": "__SingleUse_3JDR",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_32K6",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtStaRow1",
+            "X": 667,
+            "Y": 75,
+            "Width": 91,
+            "Height": 60,
+            "TextId": "__SingleUse_F9ME",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_QO57",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtStaRow4",
+            "X": 668,
+            "Y": 344,
+            "Width": 91,
+            "Height": 60,
+            "TextId": "__SingleUse_3QW7",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_EOTT",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtStaRow3",
+            "X": 668,
+            "Y": 254,
+            "Width": 91,
+            "Height": 60,
+            "TextId": "__SingleUse_0693",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_A917",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtStaRow2",
+            "X": 667,
+            "Y": 165,
+            "Width": 91,
+            "Height": 60,
+            "TextId": "__SingleUse_QA9H",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_IVNP",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtFreqRow4",
+            "X": 135,
+            "Y": 328,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_8BLQ",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_YSV9",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtFreqRow2",
+            "X": 135,
+            "Y": 150,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_2ZF2",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_W1NZ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtTemRow1",
+            "X": 532,
+            "Y": 60,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_DTAN",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_I8O6",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_4_1",
+            "X": 535,
+            "Y": 388,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_VRG1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtTemRow4",
+            "X": 534,
+            "Y": 328,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_CRD0",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_55UK",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_4_2",
+            "X": 534,
+            "Y": 300,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_TU2X",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtTemRow3",
+            "X": 533,
+            "Y": 240,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_GLAS",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_PAW4",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_4_3",
+            "X": 533,
+            "Y": 210,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_7O0Q",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtTemRow2",
+            "X": 532,
+            "Y": 150,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_4UC7",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_K22V",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtVswRow1",
+            "X": 400,
+            "Y": 60,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_CSM8",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_FWRL",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2",
+            "X": 400,
+            "Y": 120,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_FMUH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtVswRow4",
+            "X": 401,
+            "Y": 328,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_OC6Q",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_YX2D",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_1",
+            "X": 401,
+            "Y": 388,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_AC33",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtVswRow3",
+            "X": 398,
+            "Y": 240,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_HSXN",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_FQ4F",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_2",
+            "X": 398,
+            "Y": 300,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_C5TY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtVswRow2",
+            "X": 400,
+            "Y": 150,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_BC9T",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_EFNJ",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2_3",
+            "X": 400,
+            "Y": 210,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_Z7I0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtPowRow1",
+            "X": 266,
+            "Y": 60,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_JNAW",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_9H6F",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_3",
+            "X": 266,
+            "Y": 120,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_BPQI",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_3_1",
+            "X": 264,
+            "Y": 389,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_DW7N",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_3_2",
+            "X": 264,
+            "Y": 298,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_AUC1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_3_3",
+            "X": 265,
+            "Y": 209,
+            "Width": 133,
+            "Height": 30,
+            "TextId": "__SingleUse_RRWU",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 31,
+              "Green": 30,
+              "Blue": 99
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtPowRow4",
+            "X": 267,
+            "Y": 328,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_WD4N",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_WCPM",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtPowRow3",
+            "X": 266,
+            "Y": 240,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_VLWL",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_MG9M",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtPowRow2",
+            "X": 268,
+            "Y": 150,
+            "Width": 133,
+            "Height": 60,
+            "TextId": "__SingleUse_JO5X",
+            "TextRotation": "0",
+            "LineSpacing": 1,
+            "Wildcard1": {
+              "TextId": "__SingleUse_5QLR",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerNone"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "ToggleLED"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "touch_screen_with_max485_once_v1",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "screen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": false
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32L4",
+    "SubFamily": "STM32L4x6",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../touch_screen_with_max485_once_v1.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.26.1"
+}

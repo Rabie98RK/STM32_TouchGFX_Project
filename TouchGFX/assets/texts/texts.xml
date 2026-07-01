@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_RHW1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">HZ</Translation>
+      </Text>
+      <Text Id="__SingleUse_X37L" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">HZ</Translation>
+      </Text>
+      <Text Id="__SingleUse_KYJW" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">HZ</Translation>
+      </Text>
+      <Text Id="__SingleUse_RRWU" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Wat</Translation>
+      </Text>
+      <Text Id="__SingleUse_AUC1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Wat</Translation>
+      </Text>
+      <Text Id="__SingleUse_DW7N" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Wat</Translation>
+      </Text>
+      <Text Id="__SingleUse_IVNP" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_QA9H" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_A917" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_0693" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_EOTT" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_3QW7" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_7O0Q" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">T</Translation>
+      </Text>
+      <Text Id="__SingleUse_K22V" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_4UC7" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_TU2X" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">T</Translation>
+      </Text>
+      <Text Id="__SingleUse_PAW4" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_GLAS" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_VRG1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">T</Translation>
+      </Text>
+      <Text Id="__SingleUse_55UK" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_CRD0" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_3YSR" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">T</Translation>
+      </Text>
+      <Text Id="__SingleUse_EFNJ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_BC9T" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_Z7I0" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">VSWR</Translation>
+      </Text>
+      <Text Id="__SingleUse_FQ4F" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_HSXN" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_C5TY" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">VSWR</Translation>
+      </Text>
+      <Text Id="__SingleUse_YX2D" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_OC6Q" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_AC33" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">VSWR</Translation>
+      </Text>
+      <Text Id="__SingleUse_5QLR" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_JO5X" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_MG9M" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_VLWL" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_WCPM" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_WD4N" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_32K6" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">AMP_2</Translation>
+      </Text>
+      <Text Id="__SingleUse_3JDR" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_EWQA" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">AMP_3</Translation>
+      </Text>
+      <Text Id="__SingleUse_FXQ1" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z1CJ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">AMP_4</Translation>
+      </Text>
+      <Text Id="__SingleUse_B8ZY" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_EZNX" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_S69R" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_NLD4" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_90LK" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_FZ6L" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">HZ</Translation>
+      </Text>
+      <Text Id="__SingleUse_W1NZ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_2ZF2" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_9H6F" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_JNAW" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_BPQI" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Wat</Translation>
+      </Text>
+      <Text Id="__SingleUse_FWRL" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_CSM8" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_FMUH" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">VSWR</Translation>
+      </Text>
+      <Text Id="__SingleUse_I8O6" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_DTAN" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_YSV9" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">0.0</Translation>
+      </Text>
+      <Text Id="__SingleUse_8BLQ" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt; </Translation>
+      </Text>
+      <Text Id="__SingleUse_QO57" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_F9ME" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_QDEJ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">AMP_1</Translation>
+      </Text>
+      <Text Id="__SingleUse_ACTC" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_TMIC" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Error</Translation>
+      </Text>
+      <Text Id="__SingleUse_AYIB" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Stop</Translation>
+      </Text>
+      <Text Id="__SingleUse_WQPA" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Run</Translation>
+      </Text>
+      <Text Id="__SingleUse_KU1M" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">frequency</Translation>
+      </Text>
+      <Text Id="__SingleUse_IJYY" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">VSWR</Translation>
+      </Text>
+      <Text Id="__SingleUse_5QO5" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">temperature</Translation>
+      </Text>
+      <Text Id="__SingleUse_FI9R" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Status</Translation>
+      </Text>
+      <Text Id="__SingleUse_3NVU" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">AMP</Translation>
+      </Text>
+      <Text Id="__SingleUse_E53H" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Power</Translation>
+      </Text>
+      <Text Id="ResourceId2" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="ResourceId1" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">R.K</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>

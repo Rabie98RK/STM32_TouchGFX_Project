@@ -1,0 +1,7 @@
+../Core/SSD1963/SSD1963.c:15:6:SSD1963_WriteCommand	16	static
+../Core/SSD1963/SSD1963.c:23:6:SSD1963_WriteData	16	static
+../Core/SSD1963/SSD1963.c:31:6:SSD1963_SetAddressWindow	24	static
+../Core/SSD1963/SSD1963.c:47:6:SSD1963_Init	8	static
+../Core/SSD1963/SSD1963.c:129:6:SSD1963_Clear	24	static,ignoring_inline_asm
+../Core/SSD1963/SSD1963.c:158:6:SSD1963_DrawRect	32	static,ignoring_inline_asm
+../Core/SSD1963/SSD1963.c:198:6:SSD1963_WriteDataStream	24	static,ignoring_inline_asm
