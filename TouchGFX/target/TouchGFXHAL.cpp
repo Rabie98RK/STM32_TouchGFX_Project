@@ -25,6 +25,9 @@
 /* USER CODE BEGIN TouchGFXHAL.cpp */
 #include "../../../Core/SSD1963/SSD1963.h"
 #include <touchgfx/hal/OSWrappers.hpp> // <--- أضف هذا السطر هنا
+#include <TouchGFXHAL.hpp>
+#include <cstdio>
+#include <cstring>
 extern "C" void touchgfxDisplayDriverTransmitBlock(uint8_t* pixels, uint16_t x, uint16_t y, uint16_t width, uint16_t height);
 extern "C" void DisplayDriver_TransferCompleteCallback();
 
@@ -39,6 +42,7 @@ void TouchGFXHAL::initialize()
     // Please note, HAL::initialize() must be called to initialize the framework.
 
     TouchGFXGeneratedHAL::initialize();
+
 }
 
 /**
@@ -80,9 +84,7 @@ void TouchGFXHAL::setTFTFrameBuffer(uint16_t* address)
  */
 void TouchGFXHAL::flushFrameBuffer(const touchgfx::Rect& rect)
 {
-    // نترك المحرك يتعامل مع الذاكرة الجزئية بأمان تام
     TouchGFXGeneratedHAL::flushFrameBuffer(rect);
-
 }
 bool TouchGFXHAL::blockCopy(void* RESTRICT dest, const void* RESTRICT src, uint32_t numBytes)
 {
@@ -152,9 +154,8 @@ void TouchGFXHAL::endFrame()
 {
     TouchGFXGeneratedHAL::endFrame();
 
-    // محاكاة نبضة الـ VSYNC برمجياً لإعلام المحرك ببدء الإطار التالي فوراً
-//    OSWrappers::signalVSync();
 }
+
 extern "C" {
     void touchgfxDisplayDriverTransmitBlock(uint8_t* pixels, uint16_t x, uint16_t y, uint16_t width, uint16_t height)
     {

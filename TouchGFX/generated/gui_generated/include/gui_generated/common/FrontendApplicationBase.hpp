@@ -23,6 +23,11 @@ public:
     // screen
     void gotoscreenScreenNoTransition();
 
+    void gotoscreenScreenSlideTransitionWest();
+
+    // Password_Screen
+    void gotoPassword_ScreenScreenSlideTransitionEast();
+
 protected:
     touchgfx::Callback<FrontendApplicationBase> transitionCallback;
     FrontendHeap& frontendHeap;
@@ -30,6 +35,11 @@ protected:
 
     // screen
     void gotoscreenScreenNoTransitionImpl();
+
+    void gotoscreenScreenSlideTransitionWestImpl();
+
+    // Password_Screen
+    void gotoPassword_ScreenScreenSlideTransitionEastImpl();
 };
 
 #endif // FRONTENDAPPLICATIONBASE_HPP

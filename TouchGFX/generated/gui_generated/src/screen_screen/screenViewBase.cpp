@@ -7,7 +7,8 @@
 #include <texts/TextKeysAndLanguages.hpp>
 #include <images/BitmapDatabase.hpp>
 
-screenViewBase::screenViewBase()
+screenViewBase::screenViewBase() :
+    flexButtonCallback(this, &screenViewBase::flexButtonCallbackHandler)
 {
     touchgfx::CanvasWidgetRenderer::setupBuffer(canvasBuffer, CANVAS_BUFFER_SIZE);
 
@@ -201,12 +202,13 @@ screenViewBase::screenViewBase()
     textArea3_5_3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_RHW1));
     add(textArea3_5_3);
 
-    NextButton.setBoxWithBorderPosition(0, 0, 110, 61);
+    NextButton.setBoxWithBorderPosition(0, 0, 133, 61);
     NextButton.setBorderSize(5);
     NextButton.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(0, 102, 153), touchgfx::Color::getColorFromRGB(0, 153, 204), touchgfx::Color::getColorFromRGB(0, 51, 102), touchgfx::Color::getColorFromRGB(51, 102, 153));
     NextButton.setIconBitmaps(Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_ARROW_RIGHT_ALT_50_50_CEE5ED_SVG_ID), Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DONE_50_50_E8F6FB_SVG_ID));
-    NextButton.setIconXY(30, 5);
-    NextButton.setPosition(691, 418, 110, 61);
+    NextButton.setIconXY(40, 5);
+    NextButton.setAction(flexButtonCallback);
+    NextButton.setPosition(668, 418, 133, 61);
     add(NextButton);
 
     box4.setPosition(134, 0, 1, 418);
@@ -561,4 +563,15 @@ screenViewBase::~screenViewBase()
 void screenViewBase::setupScreen()
 {
 
+}
+
+void screenViewBase::flexButtonCallbackHandler(const touchgfx::AbstractButtonContainer& src)
+{
+    if (&src == &NextButton)
+    {
+        //Interaction1
+        //When NextButton clicked change screen to Password_Screen
+        //Go to Password_Screen with screen transition towards East
+        application().gotoPassword_ScreenScreenSlideTransitionEast();
+    }
 }

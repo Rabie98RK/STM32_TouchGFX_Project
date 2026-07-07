@@ -31,7 +31,11 @@ extern "C" {
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "crc.h"
+#include "spi.h"
+#include "usart.h"
+#include "gpio.h"
+#include "app_touchgfx.h"
 /* USER CODE END Includes */
 
 /* Exported types ------------------------------------------------------------*/
@@ -69,6 +73,10 @@ void Error_Handler(void);
 #define LCD_RST_GPIO_Port GPIOC
 #define EN_Pin GPIO_PIN_2
 #define EN_GPIO_Port GPIOA
+#define T_IRQ_Pin GPIO_PIN_3
+#define T_IRQ_GPIO_Port GPIOA
+#define T_CS_Pin GPIO_PIN_4
+#define T_CS_GPIO_Port GPIOA
 #define LCD_RD_Pin GPIO_PIN_4
 #define LCD_RD_GPIO_Port GPIOC
 

@@ -3,7 +3,9 @@
 
 // استدعاء ملفات الـ C
 extern "C" {
+#ifndef SIMULATOR
 #include "SSD1963GFX.h"
+#endif
 // سيتم لاحقاً جلب بايتات الـ UART إلى هنا
 }
 

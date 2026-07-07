@@ -23,18 +23,18 @@ C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.
 ../TouchGFX/target/generated/TouchGFXGeneratedHAL.hpp:30:7:TouchGFXGeneratedHAL::~TouchGFXGeneratedHAL()	1
 ../TouchGFX/target/generated/TouchGFXGeneratedHAL.hpp:30:7:virtual TouchGFXGeneratedHAL::~TouchGFXGeneratedHAL()	1
 ../TouchGFX/target/TouchGFXHAL.hpp:108:18:virtual void TouchGFXHAL::flushFrameBuffer()	1
-../TouchGFX/target/TouchGFXHAL.cpp:33:6:virtual void TouchGFXHAL::initialize()	1
-../TouchGFX/target/TouchGFXHAL.cpp:49:11:virtual uint16_t* TouchGFXHAL::getTFTFrameBuffer() const	1
-../TouchGFX/target/TouchGFXHAL.cpp:64:6:virtual void TouchGFXHAL::setTFTFrameBuffer(uint16_t*)	1
-../TouchGFX/target/TouchGFXHAL.cpp:81:6:virtual void TouchGFXHAL::flushFrameBuffer(const touchgfx::Rect&)	1
-../TouchGFX/target/TouchGFXHAL.cpp:87:6:virtual bool TouchGFXHAL::blockCopy(void*, const void*, uint32_t)	1
-../TouchGFX/target/TouchGFXHAL.cpp:96:6:virtual void TouchGFXHAL::configureInterrupts()	1
-../TouchGFX/target/TouchGFXHAL.cpp:109:6:virtual void TouchGFXHAL::enableInterrupts()	1
-../TouchGFX/target/TouchGFXHAL.cpp:122:6:virtual void TouchGFXHAL::disableInterrupts()	1
-../TouchGFX/target/TouchGFXHAL.cpp:136:6:virtual void TouchGFXHAL::enableLCDControllerInterrupt()	1
-../TouchGFX/target/TouchGFXHAL.cpp:146:6:virtual bool TouchGFXHAL::beginFrame()	1
-../TouchGFX/target/TouchGFXHAL.cpp:151:6:virtual void TouchGFXHAL::endFrame()	1
-../TouchGFX/target/TouchGFXHAL.cpp:159:10:void touchgfxDisplayDriverTransmitBlock(uint8_t*, uint16_t, uint16_t, uint16_t, uint16_t)	1
-../TouchGFX/target/TouchGFXHAL.cpp:174:9:int touchgfxDisplayDriverTransmitActive()	1
+../TouchGFX/target/TouchGFXHAL.cpp:36:6:virtual void TouchGFXHAL::initialize()	1
+../TouchGFX/target/TouchGFXHAL.cpp:53:11:virtual uint16_t* TouchGFXHAL::getTFTFrameBuffer() const	1
+../TouchGFX/target/TouchGFXHAL.cpp:68:6:virtual void TouchGFXHAL::setTFTFrameBuffer(uint16_t*)	1
+../TouchGFX/target/TouchGFXHAL.cpp:85:6:virtual void TouchGFXHAL::flushFrameBuffer(const touchgfx::Rect&)	1
+../TouchGFX/target/TouchGFXHAL.cpp:89:6:virtual bool TouchGFXHAL::blockCopy(void*, const void*, uint32_t)	1
+../TouchGFX/target/TouchGFXHAL.cpp:98:6:virtual void TouchGFXHAL::configureInterrupts()	1
+../TouchGFX/target/TouchGFXHAL.cpp:111:6:virtual void TouchGFXHAL::enableInterrupts()	1
+../TouchGFX/target/TouchGFXHAL.cpp:124:6:virtual void TouchGFXHAL::disableInterrupts()	1
+../TouchGFX/target/TouchGFXHAL.cpp:138:6:virtual void TouchGFXHAL::enableLCDControllerInterrupt()	1
+../TouchGFX/target/TouchGFXHAL.cpp:148:6:virtual bool TouchGFXHAL::beginFrame()	1
+../TouchGFX/target/TouchGFXHAL.cpp:153:6:virtual void TouchGFXHAL::endFrame()	1
+../TouchGFX/target/TouchGFXHAL.cpp:160:10:void touchgfxDisplayDriverTransmitBlock(uint8_t*, uint16_t, uint16_t, uint16_t, uint16_t)	1
+../TouchGFX/target/TouchGFXHAL.cpp:175:9:int touchgfxDisplayDriverTransmitActive()	1
 ../TouchGFX/target/TouchGFXHAL.hpp:36:7:TouchGFXHAL::~TouchGFXHAL()	1
 ../TouchGFX/target/TouchGFXHAL.hpp:36:7:virtual TouchGFXHAL::~TouchGFXHAL()	1

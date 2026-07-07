@@ -507,9 +507,9 @@
           {
             "Type": "FlexButton",
             "Name": "NextButton",
-            "X": 691,
+            "X": 668,
             "Y": 418,
-            "Width": 110,
+            "Width": 133,
             "Height": 61,
             "ButtonTrigger": {
               "Type": "TouchButtonTrigger"
@@ -517,14 +517,14 @@
             "ButtonStyles": [
               {
                 "Type": "IconButtonStyle",
-                "X": 30,
+                "X": 40,
                 "Y": 5,
                 "IconReleased": "__generated\\icon_theme_images_action_arrow_right_alt_50_50_CEE5ED.svg.png",
                 "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
               },
               {
                 "Type": "BoxWithBorderButtonStyle",
-                "Width": 110,
+                "Width": 133,
                 "Height": 61,
                 "LockToFlexButtonSize": true,
                 "BorderSize": 5,
@@ -1300,11 +1300,174 @@
           {
             "InteractionName": "Interaction1",
             "Trigger": {
-              "Type": "TriggerNone"
+              "Type": "TriggerClicked",
+              "TriggerComponent": "NextButton"
             },
             "Action": {
-              "Type": "ActionCustom",
-              "FunctionName": "ToggleLED"
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Password_Screen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Password_Screen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 180,
+              "Green": 240,
+              "Blue": 235
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box2",
+            "X": 359,
+            "Y": 294,
+            "Width": 360,
+            "Height": 51,
+            "Color": {
+              "Red": 162,
+              "Green": 177,
+              "Blue": 219
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txt_Password",
+            "X": 359,
+            "Y": 294,
+            "Width": 360,
+            "Height": 51,
+            "TextId": "__SingleUse_QP3F",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_G68G"
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "box3",
+            "X": 369,
+            "Y": 170,
+            "Width": 340,
+            "Height": 51,
+            "Color": {
+              "Red": 133,
+              "Green": 162,
+              "Blue": 237
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 384,
+            "Y": 170,
+            "Width": 310,
+            "Height": 51,
+            "TextId": "__SingleUse_VADB",
+            "TextRotation": "0"
+          },
+          {
+            "Type": "AnalogClock",
+            "Name": "analogClock1",
+            "X": 11,
+            "Y": 120,
+            "Width": 240,
+            "Height": 240,
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_analogclock_backgrounds_small_plain_dark.png",
+            "RotationCenterX": 120,
+            "RotationCenterY": 120,
+            "Preset": "alternate_theme\\presets\\analogclock\\small_plain_dark.json",
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "ClockHands": [
+              {
+                "Type": "HourClockHand",
+                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_hour_plain_dark.png",
+                "RotationCenterX": 9,
+                "RotationCenterY": 69
+              },
+              {
+                "Type": "MinuteClockHand",
+                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_minute_plain_dark.png",
+                "RotationCenterX": 10,
+                "RotationCenterY": 87
+              },
+              {
+                "Type": "SecondClockHand",
+                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_second_plain_dark.png",
+                "RotationCenterX": 2,
+                "RotationCenterY": 100
+              }
+            ],
+            "UseAmPm": true,
+            "InitialHour": 10,
+            "InitialMinute": 10
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Bake_Button",
+            "Y": 419,
+            "Width": 133,
+            "Height": 61,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "X": 40,
+                "Y": 5,
+                "IconReleased": "__generated\\icon_theme_images_hardware_keyboard_arrow_left_50_50_E8F6FB.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 133,
+                "Height": 61,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Bake_Button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "screen"
             }
           }
         ]

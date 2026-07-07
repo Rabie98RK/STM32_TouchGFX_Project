@@ -184,6 +184,18 @@
     <Filter Include="Header Files\generated\simulator\include\simulator\video">
       <UniqueIdentifier>F18DFF05-D001-1D86-FD6F-68B18C09113F</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\gui\password_screen_screen">
+      <UniqueIdentifier>D5933F9A-7650-75C7-1A6B-82FF5A05FD57</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\gui\password_screen_screen">
+      <UniqueIdentifier>DE2D3D12-ABE0-03AC-8BC3-A6E41A51125B</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\password_screen_screen">
+      <UniqueIdentifier>6C23F44F-9CB5-6A69-AAB4-FCB8CCA84F16</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\password_screen_screen">
+      <UniqueIdentifier>3C9F891A-8EAE-9C8A-8CBE-57B50316EB6C</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="$(TouchGFXReleasePath)\framework\source\platform\driver\touch\SDL2TouchController.cpp">
@@ -224,6 +236,15 @@
     </ClCompile>
     <ClCompile Include="..\..\generated\simulator\src\video\SoftwareMJPEGDecoder.cpp">
       <Filter>Source Files\generated\simulator\video</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\password_screen_screen\Password_ScreenPresenter.cpp">
+      <Filter>Source Files\gui\password_screen_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\password_screen_screen\Password_ScreenView.cpp">
+      <Filter>Source Files\gui\password_screen_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\password_screen_screen\Password_ScreenViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\password_screen_screen</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -678,6 +699,15 @@
     </ClInclude>
     <ClInclude Include="..\..\gui\include\gui\model\SSD1963GFX.h">
       <Filter>Source Files\gui\model</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenPresenter.hpp">
+      <Filter>Header Files\gui\password_screen_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenView.hpp">
+      <Filter>Header Files\gui\password_screen_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\password_screen_screen\Password_ScreenViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\password_screen_screen</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

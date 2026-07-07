@@ -6,6 +6,15 @@
   <Texts>
     <TextGroup Id="Group1" />
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_G68G" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">*****</Translation>
+      </Text>
+      <Text Id="__SingleUse_QP3F" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_VADB" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">Password</Translation>
+      </Text>
       <Text Id="__SingleUse_RHW1" Alignment="Center" TypographyId="Default">
         <Translation Language="GB">HZ</Translation>
       </Text>
