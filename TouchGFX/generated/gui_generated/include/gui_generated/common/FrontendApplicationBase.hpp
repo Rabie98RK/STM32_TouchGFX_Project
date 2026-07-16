@@ -25,6 +25,8 @@ public:
 
     void gotoscreenScreenSlideTransitionWest();
 
+    void gotoscreenScreenSlideTransitionEast();
+
     // Password_Screen
     void gotoPassword_ScreenScreenSlideTransitionEast();
 
@@ -37,6 +39,8 @@ protected:
     void gotoscreenScreenNoTransitionImpl();
 
     void gotoscreenScreenSlideTransitionWestImpl();
+
+    void gotoscreenScreenSlideTransitionEastImpl();
 
     // Password_Screen
     void gotoPassword_ScreenScreenSlideTransitionEastImpl();

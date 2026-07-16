@@ -18,6 +18,8 @@
 #include <gui/screen_screen/screenPresenter.hpp>
 #include <gui/password_screen_screen/Password_ScreenView.hpp>
 #include <gui/password_screen_screen/Password_ScreenPresenter.hpp>
+#include <gui/set_screen_screen/Set_ScreenView.hpp>
+#include <gui/set_screen_screen/Set_ScreenPresenter.hpp>
 
 
 /**
@@ -42,7 +44,8 @@ public:
      */
     typedef touchgfx::meta::TypeList< screenView,
             touchgfx::meta::TypeList< Password_ScreenView,
-            touchgfx::meta::Nil >
+            touchgfx::meta::TypeList< Set_ScreenView,
+            touchgfx::meta::Nil > >
             > GeneratedViewTypes;
 
     /**
@@ -56,7 +59,8 @@ public:
      */
     typedef touchgfx::meta::TypeList< screenPresenter,
             touchgfx::meta::TypeList< Password_ScreenPresenter,
-            touchgfx::meta::Nil >
+            touchgfx::meta::TypeList< Set_ScreenPresenter,
+            touchgfx::meta::Nil > >
             > GeneratedPresenterTypes;
 
     /**

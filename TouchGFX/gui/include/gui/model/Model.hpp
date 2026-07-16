@@ -3,6 +3,8 @@
 
 class ModelListener;
 
+
+
 // هيكل تنظيمي يجمع كل متغيرات الآلة الواحدة
 struct MachineData {
     float amp;
@@ -20,13 +22,14 @@ public:
 
     void bind(ModelListener* listener)
     {
-        modelListener = listener;
+    	modelListener = listener;
     }
 
     void tick();
 
     // مصفوفة تمثل الآلات الأربعة (كل عنصر يمثل سطر في الشاشة)
     MachineData machines[4];
+    bool dataReceived[4];
 
 protected:
     ModelListener* modelListener;

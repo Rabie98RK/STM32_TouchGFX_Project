@@ -27,10 +27,10 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "SSD1963.h"
-#include "SSD1963GFX.h"
 #include "XPT2046.h"
 #include <stdio.h>
 #include <string.h>
+#include "rs485.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -52,7 +52,9 @@
 
 /* USER CODE BEGIN PV */
 
-extern uint8_t rx_buffer[];
+static uint32_t rs485_last_poll = 0;
+#define RS485_POLL_INTERVAL_MS  500
+
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -102,6 +104,8 @@ int main(void)
   /* USER CODE BEGIN 2 */
   SSD1963_Init(); // تهيئة الشاشة وإخراجها من الطور الافتراضي الأبيض
   SSD1963_Clear(0xFFF);
+  RS485_Init();
+
 
 //  SSD1963_DrawRect(350, 190, 100, 100, 0x07E0);
   /* USER CODE END 2 */
@@ -113,7 +117,12 @@ int main(void)
     /* USER CODE END WHILE */
 
   MX_TouchGFX_Process();
-    /* USER CODE BEGIN 3 */
+
+      if (HAL_GetTick() - rs485_last_poll >= RS485_POLL_INTERVAL_MS)
+      {
+          rs485_last_poll = HAL_GetTick();
+          RS485_ProcessAll();   // هذا سيحجب التنفيذ لبعض الوقت أثناء كل دورة
+      }
   }
   /* USER CODE END 3 */
 }

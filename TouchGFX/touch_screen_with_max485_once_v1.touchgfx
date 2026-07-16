@@ -1329,8 +1329,8 @@
           {
             "Type": "Box",
             "Name": "box2",
-            "X": 359,
-            "Y": 294,
+            "X": 22,
+            "Y": 163,
             "Width": 360,
             "Height": 51,
             "Color": {
@@ -1342,8 +1342,8 @@
           {
             "Type": "TextArea",
             "Name": "txt_Password",
-            "X": 359,
-            "Y": 294,
+            "X": 22,
+            "Y": 163,
             "Width": 360,
             "Height": 51,
             "TextId": "__SingleUse_QP3F",
@@ -1355,10 +1355,10 @@
           {
             "Type": "Box",
             "Name": "box3",
-            "X": 369,
-            "Y": 170,
+            "X": 32,
+            "Y": 100,
             "Width": 340,
-            "Height": 51,
+            "Height": 50,
             "Color": {
               "Red": 133,
               "Green": 162,
@@ -1368,49 +1368,12 @@
           {
             "Type": "TextArea",
             "Name": "textArea1",
-            "X": 384,
-            "Y": 170,
-            "Width": 310,
-            "Height": 51,
+            "X": 32,
+            "Y": 100,
+            "Width": 340,
+            "Height": 50,
             "TextId": "__SingleUse_VADB",
             "TextRotation": "0"
-          },
-          {
-            "Type": "AnalogClock",
-            "Name": "analogClock1",
-            "X": 11,
-            "Y": 120,
-            "Width": 240,
-            "Height": 240,
-            "FileNameBackground": "__generated\\alternate_theme_images_widgets_analogclock_backgrounds_small_plain_dark.png",
-            "RotationCenterX": 120,
-            "RotationCenterY": 120,
-            "Preset": "alternate_theme\\presets\\analogclock\\small_plain_dark.json",
-            "Easing": "Back",
-            "EasingOption": "Out",
-            "ClockHands": [
-              {
-                "Type": "HourClockHand",
-                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_hour_plain_dark.png",
-                "RotationCenterX": 9,
-                "RotationCenterY": 69
-              },
-              {
-                "Type": "MinuteClockHand",
-                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_minute_plain_dark.png",
-                "RotationCenterX": 10,
-                "RotationCenterY": 87
-              },
-              {
-                "Type": "SecondClockHand",
-                "FileNameHandImage": "__generated\\alternate_theme_images_widgets_analogclock_hands_small_second_plain_dark.png",
-                "RotationCenterX": 2,
-                "RotationCenterY": 100
-              }
-            ],
-            "UseAmPm": true,
-            "InitialHour": 10,
-            "InitialMinute": 10
           },
           {
             "Type": "FlexButton",
@@ -1454,11 +1417,666 @@
                 }
               }
             ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_0",
+            "X": 566,
+            "Y": 350,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_1VGZ",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_delet",
+            "X": 686,
+            "Y": 350,
+            "Width": 100,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "X": 26,
+                "Y": 5,
+                "IconReleased": "__generated\\icon_theme_images_action_delete_forever_50_50_0A4557.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 201,
+                  "Green": 20,
+                  "Blue": 23
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 230,
+                  "Green": 11,
+                  "Blue": 66
+                },
+                "ColorBorderPressed": {
+                  "Red": 235,
+                  "Green": 23,
+                  "Blue": 52
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_ok",
+            "X": 416,
+            "Y": 350,
+            "Width": 100,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "X": 25,
+                "Y": 4,
+                "IconReleased": "__generated\\icon_theme_images_action_add_task_50_50_0C485C.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 230,
+                  "Blue": 23
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 26,
+                  "Green": 222,
+                  "Blue": 16
+                },
+                "ColorBorderPressed": {
+                  "Red": 77,
+                  "Green": 227,
+                  "Blue": 18
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__1",
+            "X": 446,
+            "Y": 125,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_B7CX",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__2",
+            "X": 566,
+            "Y": 125,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_G8P8",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__3",
+            "X": 686,
+            "Y": 125,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_HN2M",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__4",
+            "X": 446,
+            "Y": 200,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_4NVR",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__5",
+            "X": 566,
+            "Y": 200,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_QO1R",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__6",
+            "X": 686,
+            "Y": 200,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_QX2P",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__7",
+            "X": 446,
+            "Y": 275,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_84EX",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__8",
+            "X": 566,
+            "Y": 275,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_LDBR",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn__9",
+            "X": 686,
+            "Y": 275,
+            "Width": 70,
+            "Height": 60,
+            "ButtonTrigger": {
+              "Type": "TouchButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 4,
+                "TextId": "__SingleUse_IITR",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                },
+                "ColorPressed": {
+                  "Red": 10,
+                  "Green": 10,
+                  "Blue": 10
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 70,
+                "Height": 60,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 47,
+                  "Green": 171,
+                  "Blue": 173
+                },
+                "ColorPressed": {
+                  "Red": 25,
+                  "Green": 142,
+                  "Blue": 181
+                },
+                "ColorBorderReleased": {
+                  "Red": 14,
+                  "Green": 16,
+                  "Blue": 97
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
           }
         ],
         "Interactions": [
           {
-            "InteractionName": "Interaction1",
+            "InteractionName": "Interaction",
+            "HasCompletedTrigger": true,
             "Trigger": {
               "Type": "TriggerClicked",
               "TriggerComponent": "Bake_Button"
@@ -1467,6 +2085,235 @@
               "Type": "ActionGotoScreen",
               "ScreenTransitionType": "ScreenTransitionSlide",
               "ScreenTransitionDirection": "West",
+              "ActionComponent": "screen"
+            }
+          },
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_1"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__2"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_2"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__3"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_3"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__4"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_4"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__5"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_5"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__6"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_6"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__7"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_7"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__8"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_8"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn__9"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_9"
+            }
+          },
+          {
+            "InteractionName": "Interaction0",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_0"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_0"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_ok"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_ok"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_delet"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "fun_btn_delet"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Set_Screen",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 77,
+              "Green": 97,
+              "Blue": 10
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "buttonWithLabel1",
+            "X": 280,
+            "Y": 190,
+            "Width": 240,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_medium_rounded_normal.png",
+            "TextId": "__SingleUse_CZZY",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\medium_rounded_normal.json"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btn_bake_s3",
+            "Y": 419,
+            "Width": 133,
+            "Height": 61,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "IconButtonStyle",
+                "X": 39,
+                "Y": 6,
+                "IconReleased": "__generated\\icon_theme_images_hardware_keyboard_return_50_50_E8F6FB.svg.png",
+                "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png"
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 133,
+                "Height": 61,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn_bake_s3"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
               "ActionComponent": "screen"
             }
           }

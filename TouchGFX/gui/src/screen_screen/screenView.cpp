@@ -10,11 +10,49 @@ void screenView::setupScreen()
 {
     screenViewBase::setupScreen();
 
-    // إرسال قيم تجريبية حقيقية لفحص الألوان الثلاثة (أخضر، أصفر، أحمر)
-    updateRowData(1, 15.2, 50.0, 120.5, 1.1, 45.0, 1); // السطر 1 -> تشغيل (أخضر 🟢)
-    updateRowData(2, 10.5, 49.8, 95.0,  1.3, 38.2, 1); // السطر 2 -> تشغيل (أخضر 🟢)
-    updateRowData(3, 12.0, 50.1, 110.0, 1.2, 40.5, 2); // السطر 3 -> تحذير (أصفر 🟡)
-    updateRowData(4, 0.0,  0.0,  0.0,   0.0, 25.0, 0); // السطر 4 -> متوقف (أحمر 🔴)
+    // Row 1
+    Unicode::snprintf(txtAmpRow1Buffer,  TXTAMPROW1_SIZE,  "AMP_1");
+    Unicode::snprintf(txtFreqRow1Buffer, TXTFREQROW1_SIZE, "0.0");
+    Unicode::snprintf(txtPowRow1Buffer,  TXTPOWROW1_SIZE,  "0.0");
+    Unicode::snprintf(txtVswRow1Buffer,  TXTVSWROW1_SIZE,  "0.00");
+    Unicode::snprintf(txtTemRow1Buffer,  TXTTEMROW1_SIZE,  "0.0");
+    Unicode::snprintf(txtStaRow1Buffer,  TXTSTAROW1_SIZE,  "Stop");
+    txtAmpRow1.invalidate(); txtFreqRow1.invalidate();
+    txtPowRow1.invalidate(); txtVswRow1.invalidate();
+    txtTemRow1.invalidate(); txtStaRow1.invalidate();
+
+    // Row 2
+    Unicode::snprintf(txtAmpRow2Buffer,  TXTAMPROW2_SIZE,  "AMP_2");
+    Unicode::snprintf(txtFreqRow2Buffer, TXTFREQROW2_SIZE, "0.0");
+    Unicode::snprintf(txtPowRow2Buffer,  TXTPOWROW2_SIZE,  "0.0");
+    Unicode::snprintf(txtVswRow2Buffer,  TXTVSWROW2_SIZE,  "0.00");
+    Unicode::snprintf(txtTemRow2Buffer,  TXTTEMROW2_SIZE,  "0.0");
+    Unicode::snprintf(txtStaRow2Buffer,  TXTSTAROW2_SIZE,  "Stop");
+    txtAmpRow2.invalidate(); txtFreqRow2.invalidate();
+    txtPowRow2.invalidate(); txtVswRow2.invalidate();
+    txtTemRow2.invalidate(); txtStaRow2.invalidate();
+
+    // Row 3
+    Unicode::snprintf(txtAmpRow3Buffer,  TXTAMPROW3_SIZE,  "AMP_3");
+    Unicode::snprintf(txtFreqRow3Buffer, TXTFREQROW3_SIZE, "0.0");
+    Unicode::snprintf(txtPowRow3Buffer,  TXTPOWROW3_SIZE,  "0.0");
+    Unicode::snprintf(txtVswRow3Buffer,  TXTVSWROW3_SIZE,  "0.00");
+    Unicode::snprintf(txtTemRow3Buffer,  TXTTEMROW3_SIZE,  "0.0");
+    Unicode::snprintf(txtStaRow3Buffer,  TXTSTAROW3_SIZE,  "Stop");
+    txtAmpRow3.invalidate(); txtFreqRow3.invalidate();
+    txtPowRow3.invalidate(); txtVswRow3.invalidate();
+    txtTemRow3.invalidate(); txtStaRow3.invalidate();
+
+    // Row 4
+    Unicode::snprintf(txtAmpRow4Buffer,  TXTAMPROW4_SIZE,  "AMP_4");
+    Unicode::snprintf(txtFreqRow4Buffer, TXTFREQROW4_SIZE, "0.0");
+    Unicode::snprintf(txtPowRow4Buffer,  TXTPOWROW4_SIZE,  "0.0");
+    Unicode::snprintf(txtVswRow4Buffer,  TXTVSWROW4_SIZE,  "0.0");
+    Unicode::snprintf(txtTemRow4Buffer,  TXTTEMROW4_SIZE,  "0.0");
+    Unicode::snprintf(txtStaRow4Buffer,  TXTSTAROW4_SIZE,  "Stop");
+    txtAmpRow4.invalidate(); txtFreqRow4.invalidate();
+    txtPowRow4.invalidate(); txtVswRow4.invalidate();
+    txtTemRow4.invalidate(); txtStaRow4.invalidate();
 }
 
 void screenView::tearDownScreen()

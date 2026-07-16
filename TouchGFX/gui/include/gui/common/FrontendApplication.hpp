@@ -14,11 +14,17 @@ public:
 
     virtual ~FrontendApplication() { }
 
+    void gotoSet_ScreenScreenNoTransition();
+
     virtual void handleTickEvent()
     {
         model.tick();
         FrontendApplicationBase::handleTickEvent();
     }
+
+private:
+    void gotoSet_ScreenScreenNoTransitionImpl();
+    touchgfx::Callback<FrontendApplication> setScreenTransitionCallback;
 };
 
 #endif // FRONTENDAPPLICATION_HPP

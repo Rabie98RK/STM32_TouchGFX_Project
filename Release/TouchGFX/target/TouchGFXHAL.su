@@ -12,10 +12,10 @@
 ../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/HAL.hpp:1407:18:virtual void touchgfx::HAL::FlushCache()	0	static
 ../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/HAL.hpp:1417:18:virtual void touchgfx::HAL::InvalidateTextureCache()	0	static
 ../TouchGFX/target/TouchGFXHAL.hpp:36:7:TouchGFXHAL::~TouchGFXHAL()	0	static
-../TouchGFX/target/TouchGFXHAL.cpp:33:6:virtual void TouchGFXHAL::initialize()	0	static
-../TouchGFX/target/TouchGFXHAL.cpp:49:11:virtual uint16_t* TouchGFXHAL::getTFTFrameBuffer() const	0	static
-../TouchGFX/target/TouchGFXHAL.cpp:64:6:virtual void TouchGFXHAL::setTFTFrameBuffer(uint16_t*)	0	static
-../TouchGFX/target/TouchGFXHAL.cpp:81:6:virtual void TouchGFXHAL::flushFrameBuffer(const touchgfx::Rect&)	16	static
+../TouchGFX/target/TouchGFXHAL.cpp:36:6:virtual void TouchGFXHAL::initialize()	0	static
+../TouchGFX/target/TouchGFXHAL.cpp:53:11:virtual uint16_t* TouchGFXHAL::getTFTFrameBuffer() const	0	static
+../TouchGFX/target/TouchGFXHAL.cpp:68:6:virtual void TouchGFXHAL::setTFTFrameBuffer(uint16_t*)	0	static
+../TouchGFX/target/TouchGFXHAL.cpp:85:6:virtual void TouchGFXHAL::flushFrameBuffer(const touchgfx::Rect&)	0	static
 ../TouchGFX/target/TouchGFXHAL.cpp:89:6:virtual bool TouchGFXHAL::blockCopy(void*, const void*, uint32_t)	0	static
 ../TouchGFX/target/TouchGFXHAL.cpp:98:6:virtual void TouchGFXHAL::configureInterrupts()	0	static
 ../TouchGFX/target/TouchGFXHAL.cpp:111:6:virtual void TouchGFXHAL::enableInterrupts()	0	static
@@ -30,5 +30,5 @@
 ../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/HAL.hpp:163:18:virtual void touchgfx::HAL::setFrameBufferSize(uint16_t, uint16_t)	8	static
 ../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/HAL.hpp:767:18:virtual void touchgfx::HAL::setFrameBufferStartAddresses(void*, void*, void*)	24	static
 ../Middlewares/ST/touchgfx/framework/include/touchgfx/hal/HAL.hpp:358:28:virtual touchgfx::BlitOperations touchgfx::HAL::getBlitCaps()	0	static
-../TouchGFX/target/TouchGFXHAL.cpp:161:10:void touchgfxDisplayDriverTransmitBlock(uint8_t*, uint16_t, uint16_t, uint16_t, uint16_t)	24	static
-../TouchGFX/target/TouchGFXHAL.cpp:177:9:int touchgfxDisplayDriverTransmitActive()	0	static
+../TouchGFX/target/TouchGFXHAL.cpp:160:10:void touchgfxDisplayDriverTransmitBlock(uint8_t*, uint16_t, uint16_t, uint16_t, uint16_t)	24	static
+../TouchGFX/target/TouchGFXHAL.cpp:175:9:int touchgfxDisplayDriverTransmitActive()	0	static

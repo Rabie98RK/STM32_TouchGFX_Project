@@ -10,7 +10,6 @@
 #include <touchgfx/widgets/Box.hpp>
 #include <touchgfx/widgets/TextAreaWithWildcard.hpp>
 #include <touchgfx/widgets/TextArea.hpp>
-#include <touchgfx/containers/clock/AnalogClock.hpp>
 #include <touchgfx/containers/buttons/Buttons.hpp>
 
 class Password_ScreenViewBase : public touchgfx::View<Password_ScreenPresenter>
@@ -19,6 +18,58 @@ public:
     Password_ScreenViewBase();
     virtual ~Password_ScreenViewBase();
     virtual void setupScreen();
+
+    /*
+     * Virtual Action Handlers
+     */
+    virtual void fun_btn_1()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_2()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_3()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_4()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_5()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_6()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_7()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_8()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_9()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_0()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_ok()
+    {
+        // Override and implement this function in Password_Screen
+    }
+    virtual void fun_btn_delet()
+    {
+        // Override and implement this function in Password_Screen
+    }
 
 protected:
     FrontendApplication& application() {
@@ -34,8 +85,19 @@ protected:
     touchgfx::TextAreaWithOneWildcard txt_Password;
     touchgfx::Box box3;
     touchgfx::TextArea textArea1;
-    touchgfx::AnalogClock analogClock1;
     touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  Bake_Button;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_0;
+    touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_delet;
+    touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_ok;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__1;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__2;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__3;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__4;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__5;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__6;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__7;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__8;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn__9;
 
 private:
 

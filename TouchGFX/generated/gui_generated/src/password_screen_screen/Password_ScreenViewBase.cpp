@@ -17,36 +17,26 @@ Password_ScreenViewBase::Password_ScreenViewBase() :
     box1.setColor(touchgfx::Color::getColorFromRGB(180, 240, 235));
     add(box1);
 
-    box2.setPosition(359, 294, 360, 51);
+    box2.setPosition(22, 163, 360, 51);
     box2.setColor(touchgfx::Color::getColorFromRGB(162, 177, 219));
     add(box2);
 
-    txt_Password.setPosition(359, 294, 360, 51);
+    txt_Password.setPosition(22, 163, 360, 51);
     txt_Password.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     txt_Password.setLinespacing(0);
     txt_Password.setWildcard(touchgfx::TypedText(T___SINGLEUSE_G68G).getText());
     txt_Password.setTypedText(touchgfx::TypedText(T___SINGLEUSE_QP3F));
     add(txt_Password);
 
-    box3.setPosition(369, 170, 340, 51);
+    box3.setPosition(32, 100, 340, 50);
     box3.setColor(touchgfx::Color::getColorFromRGB(133, 162, 237));
     add(box3);
 
-    textArea1.setPosition(384, 170, 310, 51);
+    textArea1.setPosition(32, 100, 340, 50);
     textArea1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     textArea1.setLinespacing(0);
     textArea1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_VADB));
     add(textArea1);
-
-    analogClock1.setXY(11, 120);
-    analogClock1.setBackground(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_ANALOGCLOCK_BACKGROUNDS_SMALL_PLAIN_DARK_ID, 120, 120);
-    analogClock1.setupSecondHand(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_ANALOGCLOCK_HANDS_SMALL_SECOND_PLAIN_DARK_ID, 2, 100);
-    analogClock1.setupMinuteHand(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_ANALOGCLOCK_HANDS_SMALL_MINUTE_PLAIN_DARK_ID, 10, 87);
-    analogClock1.setMinuteHandSecondCorrection(false);
-    analogClock1.setupHourHand(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_ANALOGCLOCK_HANDS_SMALL_HOUR_PLAIN_DARK_ID, 9, 69);
-    analogClock1.setHourHandMinuteCorrection(false);
-    analogClock1.initializeTime12Hour(10, 10, 0, true);
-    add(analogClock1);
 
     Bake_Button.setBoxWithBorderPosition(0, 0, 133, 61);
     Bake_Button.setBorderSize(5);
@@ -56,6 +46,124 @@ Password_ScreenViewBase::Password_ScreenViewBase() :
     Bake_Button.setAction(flexButtonCallback);
     Bake_Button.setPosition(0, 419, 133, 61);
     add(Bake_Button);
+
+    btn_0.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn_0.setBorderSize(5);
+    btn_0.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn_0.setText(TypedText(T___SINGLEUSE_1VGZ));
+    btn_0.setTextPosition(0, 4, 70, 60);
+    btn_0.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_0.setAction(flexButtonCallback);
+    btn_0.setPosition(566, 350, 70, 60);
+    add(btn_0);
+
+    btn_delet.setBoxWithBorderPosition(0, 0, 100, 60);
+    btn_delet.setBorderSize(5);
+    btn_delet.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(201, 20, 23), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(230, 11, 66), touchgfx::Color::getColorFromRGB(235, 23, 52));
+    btn_delet.setIconBitmaps(Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DELETE_FOREVER_50_50_0A4557_SVG_ID), Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DONE_50_50_E8F6FB_SVG_ID));
+    btn_delet.setIconXY(26, 5);
+    btn_delet.setAction(flexButtonCallback);
+    btn_delet.setPosition(686, 350, 100, 60);
+    add(btn_delet);
+
+    btn_ok.setBoxWithBorderPosition(0, 0, 100, 60);
+    btn_ok.setBorderSize(5);
+    btn_ok.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 230, 23), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(26, 222, 16), touchgfx::Color::getColorFromRGB(77, 227, 18));
+    btn_ok.setIconBitmaps(Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_ADD_TASK_50_50_0C485C_SVG_ID), Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DONE_50_50_E8F6FB_SVG_ID));
+    btn_ok.setIconXY(25, 4);
+    btn_ok.setAction(flexButtonCallback);
+    btn_ok.setPosition(416, 350, 100, 60);
+    add(btn_ok);
+
+    btn__1.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__1.setBorderSize(5);
+    btn__1.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__1.setText(TypedText(T___SINGLEUSE_B7CX));
+    btn__1.setTextPosition(0, 4, 70, 60);
+    btn__1.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__1.setAction(flexButtonCallback);
+    btn__1.setPosition(446, 125, 70, 60);
+    add(btn__1);
+
+    btn__2.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__2.setBorderSize(5);
+    btn__2.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__2.setText(TypedText(T___SINGLEUSE_G8P8));
+    btn__2.setTextPosition(0, 4, 70, 60);
+    btn__2.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__2.setAction(flexButtonCallback);
+    btn__2.setPosition(566, 125, 70, 60);
+    add(btn__2);
+
+    btn__3.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__3.setBorderSize(5);
+    btn__3.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__3.setText(TypedText(T___SINGLEUSE_HN2M));
+    btn__3.setTextPosition(0, 4, 70, 60);
+    btn__3.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__3.setAction(flexButtonCallback);
+    btn__3.setPosition(686, 125, 70, 60);
+    add(btn__3);
+
+    btn__4.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__4.setBorderSize(5);
+    btn__4.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__4.setText(TypedText(T___SINGLEUSE_4NVR));
+    btn__4.setTextPosition(0, 4, 70, 60);
+    btn__4.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__4.setAction(flexButtonCallback);
+    btn__4.setPosition(446, 200, 70, 60);
+    add(btn__4);
+
+    btn__5.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__5.setBorderSize(5);
+    btn__5.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__5.setText(TypedText(T___SINGLEUSE_QO1R));
+    btn__5.setTextPosition(0, 4, 70, 60);
+    btn__5.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__5.setAction(flexButtonCallback);
+    btn__5.setPosition(566, 200, 70, 60);
+    add(btn__5);
+
+    btn__6.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__6.setBorderSize(5);
+    btn__6.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__6.setText(TypedText(T___SINGLEUSE_QX2P));
+    btn__6.setTextPosition(0, 4, 70, 60);
+    btn__6.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__6.setAction(flexButtonCallback);
+    btn__6.setPosition(686, 200, 70, 60);
+    add(btn__6);
+
+    btn__7.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__7.setBorderSize(5);
+    btn__7.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__7.setText(TypedText(T___SINGLEUSE_84EX));
+    btn__7.setTextPosition(0, 4, 70, 60);
+    btn__7.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__7.setAction(flexButtonCallback);
+    btn__7.setPosition(446, 275, 70, 60);
+    add(btn__7);
+
+    btn__8.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__8.setBorderSize(5);
+    btn__8.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__8.setText(TypedText(T___SINGLEUSE_LDBR));
+    btn__8.setTextPosition(0, 4, 70, 60);
+    btn__8.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__8.setAction(flexButtonCallback);
+    btn__8.setPosition(566, 275, 70, 60);
+    add(btn__8);
+
+    btn__9.setBoxWithBorderPosition(0, 0, 70, 60);
+    btn__9.setBorderSize(5);
+    btn__9.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(47, 171, 173), touchgfx::Color::getColorFromRGB(25, 142, 181), touchgfx::Color::getColorFromRGB(14, 16, 97), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn__9.setText(TypedText(T___SINGLEUSE_IITR));
+    btn__9.setTextPosition(0, 4, 70, 60);
+    btn__9.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn__9.setAction(flexButtonCallback);
+    btn__9.setPosition(686, 275, 70, 60);
+    add(btn__9);
 }
 
 Password_ScreenViewBase::~Password_ScreenViewBase()
@@ -72,9 +180,93 @@ void Password_ScreenViewBase::flexButtonCallbackHandler(const touchgfx::Abstract
 {
     if (&src == &Bake_Button)
     {
-        //Interaction1
+        //Interaction
         //When Bake_Button clicked change screen to screen
         //Go to screen with screen transition towards West
         application().gotoscreenScreenSlideTransitionWest();
+    }
+    if (&src == &btn__1)
+    {
+        //Interaction1
+        //When btn__1 clicked call virtual function
+        //Call fun_btn_1
+        fun_btn_1();
+    }
+    if (&src == &btn__2)
+    {
+        //Interaction2
+        //When btn__2 clicked call virtual function
+        //Call fun_btn_2
+        fun_btn_2();
+    }
+    if (&src == &btn__3)
+    {
+        //Interaction3
+        //When btn__3 clicked call virtual function
+        //Call fun_btn_3
+        fun_btn_3();
+    }
+    if (&src == &btn__4)
+    {
+        //Interaction4
+        //When btn__4 clicked call virtual function
+        //Call fun_btn_4
+        fun_btn_4();
+    }
+    if (&src == &btn__5)
+    {
+        //Interaction5
+        //When btn__5 clicked call virtual function
+        //Call fun_btn_5
+        fun_btn_5();
+    }
+    if (&src == &btn__6)
+    {
+        //Interaction6
+        //When btn__6 clicked call virtual function
+        //Call fun_btn_6
+        fun_btn_6();
+    }
+    if (&src == &btn__7)
+    {
+        //Interaction7
+        //When btn__7 clicked call virtual function
+        //Call fun_btn_7
+        fun_btn_7();
+    }
+    if (&src == &btn__8)
+    {
+        //Interaction8
+        //When btn__8 clicked call virtual function
+        //Call fun_btn_8
+        fun_btn_8();
+    }
+    if (&src == &btn__9)
+    {
+        //Interaction9
+        //When btn__9 clicked call virtual function
+        //Call fun_btn_9
+        fun_btn_9();
+    }
+    if (&src == &btn_0)
+    {
+        //Interaction0
+        //When btn_0 clicked call virtual function
+        //Call fun_btn_0
+        fun_btn_0();
+    }
+    if (&src == &btn_ok)
+    {
+        //Interaction10
+        //When btn_ok clicked call virtual function
+        //Call fun_btn_ok
+        fun_btn_ok();
+    }
+    if (&src == &btn_delet)
+    {
+        //Interaction11
+        //When btn_delet clicked call virtual function
+        //Call fun_btn_delet
+        fun_btn_delet();
     }
 }

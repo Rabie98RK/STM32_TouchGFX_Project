@@ -196,6 +196,18 @@
     <Filter Include="Header Files\generated\gui_generated\password_screen_screen">
       <UniqueIdentifier>3C9F891A-8EAE-9C8A-8CBE-57B50316EB6C</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\gui\set_screen_screen">
+      <UniqueIdentifier>272B1BDE-55C1-E089-86DE-900038C28220</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\gui\set_screen_screen">
+      <UniqueIdentifier>E3914D3A-3964-CBAD-881B-9E06DF0AF1FA</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\generated\gui_generated\set_screen_screen">
+      <UniqueIdentifier>48D72D09-303E-0D11-336F-ACA96237B981</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\generated\gui_generated\set_screen_screen">
+      <UniqueIdentifier>88FF884B-C10D-1934-10A2-AD949CF5835C</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="$(TouchGFXReleasePath)\framework\source\platform\driver\touch\SDL2TouchController.cpp">
@@ -245,6 +257,15 @@
     </ClCompile>
     <ClCompile Include="..\..\generated\gui_generated\src\password_screen_screen\Password_ScreenViewBase.cpp">
       <Filter>Source Files\generated\gui_generated\password_screen_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\set_screen_screen\Set_ScreenPresenter.cpp">
+      <Filter>Source Files\gui\set_screen_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\gui\src\set_screen_screen\Set_ScreenView.cpp">
+      <Filter>Source Files\gui\set_screen_screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\generated\gui_generated\src\set_screen_screen\Set_ScreenViewBase.cpp">
+      <Filter>Source Files\generated\gui_generated\set_screen_screen</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -708,6 +729,15 @@
     </ClInclude>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\password_screen_screen\Password_ScreenViewBase.hpp">
       <Filter>Header Files\generated\gui_generated\password_screen_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\set_screen_screen\Set_ScreenPresenter.hpp">
+      <Filter>Header Files\gui\set_screen_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\gui\include\gui\set_screen_screen\Set_ScreenView.hpp">
+      <Filter>Header Files\gui\set_screen_screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\set_screen_screen\Set_ScreenViewBase.hpp">
+      <Filter>Header Files\generated\gui_generated\set_screen_screen</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

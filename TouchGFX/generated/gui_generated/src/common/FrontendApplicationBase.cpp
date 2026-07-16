@@ -12,6 +12,8 @@
 #include <gui/screen_screen/screenPresenter.hpp>
 #include <gui/password_screen_screen/Password_ScreenView.hpp>
 #include <gui/password_screen_screen/Password_ScreenPresenter.hpp>
+#include <gui/set_screen_screen/Set_ScreenView.hpp>
+#include <gui/set_screen_screen/Set_ScreenPresenter.hpp>
 
 using namespace touchgfx;
 
@@ -51,6 +53,17 @@ void FrontendApplicationBase::gotoscreenScreenSlideTransitionWest()
 void FrontendApplicationBase::gotoscreenScreenSlideTransitionWestImpl()
 {
     touchgfx::makeTransition<screenView, screenPresenter, touchgfx::SlideTransition<WEST>, Model >(&currentScreen, &currentPresenter, frontendHeap, &currentTransition, &model);
+}
+
+void FrontendApplicationBase::gotoscreenScreenSlideTransitionEast()
+{
+    transitionCallback = touchgfx::Callback<FrontendApplicationBase>(this, &FrontendApplicationBase::gotoscreenScreenSlideTransitionEastImpl);
+    pendingScreenTransitionCallback = &transitionCallback;
+}
+
+void FrontendApplicationBase::gotoscreenScreenSlideTransitionEastImpl()
+{
+    touchgfx::makeTransition<screenView, screenPresenter, touchgfx::SlideTransition<EAST>, Model >(&currentScreen, &currentPresenter, frontendHeap, &currentTransition, &model);
 }
 
 // Password_Screen

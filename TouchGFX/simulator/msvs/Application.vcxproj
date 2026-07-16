@@ -27,6 +27,9 @@
     <ClCompile Include="..\..\gui\src\password_screen_screen\Password_ScreenPresenter.cpp"/>
     <ClCompile Include="..\..\gui\src\password_screen_screen\Password_ScreenView.cpp"/>
     <ClCompile Include="..\..\generated\gui_generated\src\password_screen_screen\Password_ScreenViewBase.cpp"/>
+    <ClCompile Include="..\..\gui\src\set_screen_screen\Set_ScreenPresenter.cpp"/>
+    <ClCompile Include="..\..\gui\src\set_screen_screen\Set_ScreenView.cpp"/>
+    <ClCompile Include="..\..\generated\gui_generated\src\set_screen_screen\Set_ScreenViewBase.cpp"/>
   </ItemGroup>
   <ItemGroup>
     <None Include="$(ApplicationRoot)\assets\texts\texts.xml"/>
@@ -184,6 +187,9 @@
     <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenPresenter.hpp"/>
     <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenView.hpp"/>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\password_screen_screen\Password_ScreenViewBase.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\set_screen_screen\Set_ScreenPresenter.hpp"/>
+    <ClInclude Include="..\..\gui\include\gui\set_screen_screen\Set_ScreenView.hpp"/>
+    <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\set_screen_screen\Set_ScreenViewBase.hpp"/>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="$(ApplicationRoot)\generated\simulator\touchgfx.rc"/>

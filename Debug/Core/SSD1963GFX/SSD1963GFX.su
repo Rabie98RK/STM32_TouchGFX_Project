@@ -1,7 +1,0 @@
-../Core/SSD1963GFX/SSD1963GFX.c:36:9:CharToHex	16	static
-../Core/SSD1963GFX/SSD1963GFX.c:43:6:Convert_ASCII_To_Bytes	32	static
-../Core/SSD1963GFX/SSD1963GFX.c:51:6:Smart_Process_Data	88	static
-../Core/SSD1963GFX/SSD1963GFX.c:70:6:Process_Standard_Packet	24	static
-../Core/SSD1963GFX/SSD1963GFX.c:102:6:RS485_SafeTransmit	24	static
-../Core/SSD1963GFX/SSD1963GFX.c:111:6:RS485_Send_Query	16	static
-../Core/SSD1963GFX/SSD1963GFX.c:123:6:HAL_UARTEx_RxEventCallback	16	static
