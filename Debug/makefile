@@ -122,7 +122,7 @@ main-build: touch_screen_with_max485_once_v1.elf secondary-outputs
 
 # Tool invocations
 touch_screen_with_max485_once_v1.elf touch_screen_with_max485_once_v1.map: $(OBJS) $(USER_OBJS) C:\Users\R.K\STM32CubeIDE\workspace_2.1.0\touch_screen_with_max485_once_v1\STM32L476RGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-g++ -o "touch_screen_with_max485_once_v1.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\R.K\STM32CubeIDE\workspace_2.1.0\touch_screen_with_max485_once_v1\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="touch_screen_with_max485_once_v1.map" -Wl,--gc-sections -static -L"C:\Users\R.K\STM32CubeIDE\workspace_2.1.0\test_touch_screen\Middlewares\ST\touchgfx\lib\core\cortex_m4f\gcc" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
+	arm-none-eabi-g++ -o "touch_screen_with_max485_once_v1.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\R.K\STM32CubeIDE\workspace_2.1.0\touch_screen_with_max485_once_v1\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="touch_screen_with_max485_once_v1.map" -Wl,--gc-sections -static -L"C:\Users\R.K\STM32CubeIDE\workspace_2.1.0\touch_screen_with_max485_once_v1\Middlewares\ST\touchgfx\lib\core\cortex_m4f\gcc" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -lstdc++ -lsupc++ -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

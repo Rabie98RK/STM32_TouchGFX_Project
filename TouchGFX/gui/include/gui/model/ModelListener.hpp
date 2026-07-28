@@ -16,7 +16,12 @@ public:
     }
 
     // 🟢 تعريف الدالة هنا كواجهة فارغة ليتمكن الـ Model من رؤيتها واستدعائها
-    virtual void onDataReceived(uint8_t row, float amp, float freq, float pow, float vswr, float temp, int status) {}
+    virtual void onDataReceived(uint8_t row,
+                                float frequency,
+                                float power,
+                                float vswr,
+                                float temperature,
+                                bool online) {}
 
 protected:
     Model* model;

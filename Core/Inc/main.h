@@ -61,8 +61,6 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define led_Pin GPIO_PIN_13
-#define led_GPIO_Port GPIOC
 #define LCD_RS_Pin GPIO_PIN_0
 #define LCD_RS_GPIO_Port GPIOC
 #define LCD_WR_Pin GPIO_PIN_1
@@ -71,14 +69,16 @@ void Error_Handler(void);
 #define LCD_CS_GPIO_Port GPIOC
 #define LCD_RST_Pin GPIO_PIN_3
 #define LCD_RST_GPIO_Port GPIOC
-#define EN_Pin GPIO_PIN_2
-#define EN_GPIO_Port GPIOA
 #define T_IRQ_Pin GPIO_PIN_3
 #define T_IRQ_GPIO_Port GPIOA
 #define T_CS_Pin GPIO_PIN_4
 #define T_CS_GPIO_Port GPIOA
 #define LCD_RD_Pin GPIO_PIN_4
 #define LCD_RD_GPIO_Port GPIOC
+#define EN_Pin GPIO_PIN_9
+#define EN_GPIO_Port GPIOC
+#define led_Pin GPIO_PIN_10
+#define led_GPIO_Port GPIOC
 
 /* USER CODE BEGIN Private defines */
 

@@ -19,7 +19,6 @@
 #define SCREEN_HEIGHT   480
 
 extern SPI_HandleTypeDef hspi1;
-extern UART_HandleTypeDef huart1;
 
 void  XPT2046_Init(void);
 bool  XPT2046_IsTouched(void);

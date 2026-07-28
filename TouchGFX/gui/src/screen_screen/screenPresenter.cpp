@@ -14,7 +14,12 @@ void screenPresenter::deactivate()
 {
 }
 
-void screenPresenter::onDataReceived(uint8_t row, float amp, float freq, float pow, float vswr, float temp, int status)
+void screenPresenter::onDataReceived(uint8_t row,
+                                     float frequency,
+                                     float power,
+                                     float vswr,
+                                     float temperature,
+                                     bool online)
 {
-    view.updateRowData(row, amp, freq, pow, vswr, temp, status);
+    view.updateRowData(row, frequency, power, vswr, temperature, online);
 }

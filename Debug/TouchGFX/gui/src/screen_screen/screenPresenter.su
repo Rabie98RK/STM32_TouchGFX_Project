@@ -1,7 +1,7 @@
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:10:5:ModelListener::ModelListener()	16	static
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:11:13:ModelListener::~ModelListener()	16	static
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:11:13:virtual ModelListener::~ModelListener()	16	static
-../TouchGFX/gui/include/gui/model/ModelListener.hpp:19:18:virtual void ModelListener::onDataReceived(uint8_t, float, float, float, float, float, int)	40	static
+../TouchGFX/gui/include/gui/model/ModelListener.hpp:19:18:virtual void ModelListener::onDataReceived(uint8_t, float, float, float, float, bool)	32	static
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:37:18:virtual void touchgfx::Presenter::activate()	16	static
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:47:18:virtual void touchgfx::Presenter::deactivate()	16	static
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:52:13:touchgfx::Presenter::~Presenter()	16	static
@@ -10,6 +10,6 @@ C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:4:1:screenPresenter::screenPresenter(screenView&)	16	static
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:9:6:virtual void screenPresenter::activate()	16	static
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:13:6:virtual void screenPresenter::deactivate()	16	static
-../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:17:6:virtual void screenPresenter::onDataReceived(uint8_t, float, float, float, float, float, int)	40	static
+../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:17:6:virtual void screenPresenter::onDataReceived(uint8_t, float, float, float, float, bool)	32	static
 ../TouchGFX/gui/include/gui/screen_screen/screenPresenter.hpp:12:7:screenPresenter::~screenPresenter()	16	static
 ../TouchGFX/gui/include/gui/screen_screen/screenPresenter.hpp:12:7:virtual screenPresenter::~screenPresenter()	16	static

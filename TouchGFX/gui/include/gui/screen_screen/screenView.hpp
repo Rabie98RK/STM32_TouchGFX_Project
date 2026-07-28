@@ -12,7 +12,12 @@ public:
     virtual void tearDownScreen();
 
     // دالة تحديث البيانات الخاصة بنا
-    void updateRowData(uint8_t rowNumber, float amp, float freq, float pow, float vswr, float temp, int status);
+    void updateRowData(uint8_t rowNumber,
+                       float frequency,
+                       float power,
+                       float vswr,
+                       float temperature,
+                       bool online);
 
 protected:
 };

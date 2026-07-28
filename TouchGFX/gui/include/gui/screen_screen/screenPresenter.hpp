@@ -18,7 +18,12 @@ public:
     virtual void deactivate();
 
     // 🟢 هذه الدالة ستقوم الآن بوراثة دورها بشكل صحيح من ModelListener
-    virtual void onDataReceived(uint8_t row, float amp, float freq, float pow, float vswr, float temp, int status);
+    virtual void onDataReceived(uint8_t row,
+                                float frequency,
+                                float power,
+                                float vswr,
+                                float temperature,
+                                bool online);
 
 private:
     screenPresenter();
