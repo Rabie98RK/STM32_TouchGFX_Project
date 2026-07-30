@@ -24,13 +24,19 @@ screenViewBase::screenViewBase() :
     box2.setColor(touchgfx::Color::getColorFromRGB(111, 141, 247));
     add(box2);
 
+    textArea1_2_2_1.setPosition(666, 15, 133, 30);
+    textArea1_2_2_1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_2_1.setLinespacing(0);
+    textArea1_2_2_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_AN8G));
+    add(textArea1_2_2_1);
+
     textArea1_2_1.setPosition(1, 15, 133, 30);
     textArea1_2_1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     textArea1_2_1.setLinespacing(0);
     textArea1_2_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_3NVU));
     add(textArea1_2_1);
 
-    textArea1_2_2.setPosition(666, 15, 133, 30);
+    textArea1_2_2.setPosition(133, 15, 133, 30);
     textArea1_2_2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     textArea1_2_2.setLinespacing(0);
     textArea1_2_2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_FI9R));
@@ -47,12 +53,6 @@ screenViewBase::screenViewBase() :
     textArea1_2_4.setLinespacing(0);
     textArea1_2_4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_IJYY));
     add(textArea1_2_4);
-
-    textArea1_2_5.setPosition(133, 15, 133, 30);
-    textArea1_2_5.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
-    textArea1_2_5.setLinespacing(0);
-    textArea1_2_5.setTypedText(touchgfx::TypedText(T___SINGLEUSE_KU1M));
-    add(textArea1_2_5);
 
     textArea1_2.setPosition(267, 15, 133, 30);
     textArea1_2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
@@ -158,49 +158,9 @@ screenViewBase::screenViewBase() :
     box3_6_4_3.setColor(touchgfx::Color::getColorFromRGB(161, 154, 154));
     add(box3_6_4_3);
 
-    txtFreqRow1.setPosition(134, 60, 133, 60);
-    txtFreqRow1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
-    txtFreqRow1.setLinespacing(1);
-    Unicode::snprintf(txtFreqRow1Buffer, TXTFREQROW1_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_NLD4).getText());
-    txtFreqRow1.setWildcard(txtFreqRow1Buffer);
-    txtFreqRow1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_90LK));
-    add(txtFreqRow1);
-
-    textArea3_5.setPosition(135, 120, 133, 30);
-    textArea3_5.setColor(touchgfx::Color::getColorFromRGB(31, 30, 99));
-    textArea3_5.setLinespacing(0);
-    textArea3_5.setTypedText(touchgfx::TypedText(T___SINGLEUSE_FZ6L));
-    add(textArea3_5);
-
-    textArea3_5_1.setPosition(134, 388, 133, 30);
-    textArea3_5_1.setColor(touchgfx::Color::getColorFromRGB(31, 30, 99));
-    textArea3_5_1.setLinespacing(0);
-    textArea3_5_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_KYJW));
-    add(textArea3_5_1);
-
-    textArea3_5_2.setPosition(134, 300, 133, 30);
-    textArea3_5_2.setColor(touchgfx::Color::getColorFromRGB(31, 30, 99));
-    textArea3_5_2.setLinespacing(0);
-    textArea3_5_2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_X37L));
-    add(textArea3_5_2);
-
-    txtFreqRow3.setPosition(134, 239, 133, 60);
-    txtFreqRow3.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
-    txtFreqRow3.setLinespacing(1);
-    Unicode::snprintf(txtFreqRow3Buffer, TXTFREQROW3_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_EZNX).getText());
-    txtFreqRow3.setWildcard(txtFreqRow3Buffer);
-    txtFreqRow3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_S69R));
-    add(txtFreqRow3);
-
     box3_6_5_3.setPosition(134, 150, 133, 90);
     box3_6_5_3.setColor(touchgfx::Color::getColorFromRGB(161, 154, 154));
     add(box3_6_5_3);
-
-    textArea3_5_3.setPosition(133, 209, 133, 30);
-    textArea3_5_3.setColor(touchgfx::Color::getColorFromRGB(31, 30, 99));
-    textArea3_5_3.setLinespacing(0);
-    textArea3_5_3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_RHW1));
-    add(textArea3_5_3);
 
     NextButton.setBoxWithBorderPosition(0, 0, 133, 61);
     NextButton.setBorderSize(5);
@@ -227,11 +187,11 @@ screenViewBase::screenViewBase() :
     box4_3.setColor(touchgfx::Color::getColorFromRGB(15, 6, 6));
     add(box4_3);
 
-    box4_4.setPosition(667, 0, 1, 418);
+    box4_4.setPosition(663, 0, 1, 418);
     box4_4.setColor(touchgfx::Color::getColorFromRGB(15, 6, 6));
     add(box4_4);
 
-    circleStatusRow1.setPosition(759, 85, 40, 40);
+    circleStatusRow1.setPosition(227, 85, 40, 40);
     circleStatusRow1.setCenter(20, 20);
     circleStatusRow1.setRadius(15);
     circleStatusRow1.setLineWidth(0);
@@ -240,7 +200,7 @@ screenViewBase::screenViewBase() :
     circleStatusRow1.setPainter(circleStatusRow1Painter);
     add(circleStatusRow1);
 
-    circleStatusRow4.setPosition(759, 354, 40, 40);
+    circleStatusRow4.setPosition(226, 354, 40, 40);
     circleStatusRow4.setCenter(20, 20);
     circleStatusRow4.setRadius(15);
     circleStatusRow4.setLineWidth(0);
@@ -249,7 +209,7 @@ screenViewBase::screenViewBase() :
     circleStatusRow4.setPainter(circleStatusRow4Painter);
     add(circleStatusRow4);
 
-    circle1_1_1.setPosition(141, 429, 40, 40);
+    circle1_1_1.setPosition(244, 433, 40, 40);
     circle1_1_1.setCenter(20, 20);
     circle1_1_1.setRadius(15);
     circle1_1_1.setLineWidth(0);
@@ -258,16 +218,7 @@ screenViewBase::screenViewBase() :
     circle1_1_1.setPainter(circle1_1_1Painter);
     add(circle1_1_1);
 
-    circle1_1_2.setPosition(321, 429, 40, 40);
-    circle1_1_2.setCenter(20, 20);
-    circle1_1_2.setRadius(15);
-    circle1_1_2.setLineWidth(0);
-    circle1_1_2.setArc(0, 360);
-    circle1_1_2Painter.setColor(touchgfx::Color::getColorFromRGB(240, 206, 14));
-    circle1_1_2.setPainter(circle1_1_2Painter);
-    add(circle1_1_2);
-
-    circle1_1_3.setPosition(501, 429, 40, 40);
+    circle1_1_3.setPosition(510, 429, 40, 40);
     circle1_1_3.setCenter(20, 20);
     circle1_1_3.setRadius(15);
     circle1_1_3.setLineWidth(0);
@@ -276,7 +227,7 @@ screenViewBase::screenViewBase() :
     circle1_1_3.setPainter(circle1_1_3Painter);
     add(circle1_1_3);
 
-    circleStatusRow3.setPosition(759, 264, 40, 40);
+    circleStatusRow3.setPosition(227, 263, 40, 40);
     circleStatusRow3.setCenter(20, 20);
     circleStatusRow3.setRadius(15);
     circleStatusRow3.setLineWidth(0);
@@ -285,7 +236,7 @@ screenViewBase::screenViewBase() :
     circleStatusRow3.setPainter(circleStatusRow3Painter);
     add(circleStatusRow3);
 
-    circleStatusRow2.setPosition(759, 175, 40, 40);
+    circleStatusRow2.setPosition(228, 174, 40, 40);
     circleStatusRow2.setCenter(20, 20);
     circleStatusRow2.setRadius(15);
     circleStatusRow2.setLineWidth(0);
@@ -294,23 +245,17 @@ screenViewBase::screenViewBase() :
     circleStatusRow2.setPainter(circleStatusRow2Painter);
     add(circleStatusRow2);
 
-    textArea1.setPosition(361, 434, 140, 30);
+    textArea1.setPosition(329, 423, 140, 60);
     textArea1.setColor(touchgfx::Color::getColorFromRGB(42, 224, 13));
     textArea1.setLinespacing(0);
     textArea1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_WQPA));
     add(textArea1);
 
-    textArea1_3.setPosition(1, 434, 140, 30);
+    textArea1_3.setPosition(65, 423, 140, 60);
     textArea1_3.setColor(touchgfx::Color::getColorFromRGB(235, 12, 12));
     textArea1_3.setLinespacing(0);
     textArea1_3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_AYIB));
     add(textArea1_3);
-
-    textArea1_4.setPosition(181, 434, 140, 30);
-    textArea1_4.setColor(touchgfx::Color::getColorFromRGB(240, 206, 12));
-    textArea1_4.setLinespacing(0);
-    textArea1_4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_TMIC));
-    add(textArea1_4);
 
     txtAmpRow1.setPosition(4, 75, 130, 60);
     txtAmpRow1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
@@ -344,7 +289,7 @@ screenViewBase::screenViewBase() :
     txtAmpRow2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_3JDR));
     add(txtAmpRow2);
 
-    txtStaRow1.setPosition(667, 75, 91, 60);
+    txtStaRow1.setPosition(135, 75, 91, 60);
     txtStaRow1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     txtStaRow1.setLinespacing(1);
     Unicode::snprintf(txtStaRow1Buffer, TXTSTAROW1_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_QO57).getText());
@@ -352,7 +297,7 @@ screenViewBase::screenViewBase() :
     txtStaRow1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_F9ME));
     add(txtStaRow1);
 
-    txtStaRow4.setPosition(668, 344, 91, 60);
+    txtStaRow4.setPosition(135, 344, 91, 60);
     txtStaRow4.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     txtStaRow4.setLinespacing(1);
     Unicode::snprintf(txtStaRow4Buffer, TXTSTAROW4_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_EOTT).getText());
@@ -360,7 +305,7 @@ screenViewBase::screenViewBase() :
     txtStaRow4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_3QW7));
     add(txtStaRow4);
 
-    txtStaRow3.setPosition(668, 254, 91, 60);
+    txtStaRow3.setPosition(136, 253, 91, 60);
     txtStaRow3.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     txtStaRow3.setLinespacing(1);
     Unicode::snprintf(txtStaRow3Buffer, TXTSTAROW3_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_A917).getText());
@@ -368,29 +313,13 @@ screenViewBase::screenViewBase() :
     txtStaRow3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_0693));
     add(txtStaRow3);
 
-    txtStaRow2.setPosition(667, 165, 91, 60);
+    txtStaRow2.setPosition(136, 164, 91, 60);
     txtStaRow2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     txtStaRow2.setLinespacing(1);
     Unicode::snprintf(txtStaRow2Buffer, TXTSTAROW2_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_IVNP).getText());
     txtStaRow2.setWildcard(txtStaRow2Buffer);
     txtStaRow2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_QA9H));
     add(txtStaRow2);
-
-    txtFreqRow4.setPosition(135, 328, 133, 60);
-    txtFreqRow4.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
-    txtFreqRow4.setLinespacing(1);
-    Unicode::snprintf(txtFreqRow4Buffer, TXTFREQROW4_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_YSV9).getText());
-    txtFreqRow4.setWildcard(txtFreqRow4Buffer);
-    txtFreqRow4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_8BLQ));
-    add(txtFreqRow4);
-
-    txtFreqRow2.setPosition(135, 150, 133, 60);
-    txtFreqRow2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
-    txtFreqRow2.setLinespacing(1);
-    Unicode::snprintf(txtFreqRow2Buffer, TXTFREQROW2_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_W1NZ).getText());
-    txtFreqRow2.setWildcard(txtFreqRow2Buffer);
-    txtFreqRow2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_2ZF2));
-    add(txtFreqRow2);
 
     txtTemRow1.setPosition(532, 60, 133, 60);
     txtTemRow1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
@@ -553,6 +482,22 @@ screenViewBase::screenViewBase() :
     txtPowRow2.setWildcard(txtPowRow2Buffer);
     txtPowRow2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_JO5X));
     add(txtPowRow2);
+
+    toggleButtonRow1.setXY(664, 75);
+    toggleButtonRow1.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_OFF_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_ON_ACTIVE_ID));
+    add(toggleButtonRow1);
+
+    toggleButtonRow2.setXY(664, 170);
+    toggleButtonRow2.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_OFF_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_ON_ACTION_ID));
+    add(toggleButtonRow2);
+
+    toggleButtonRow3.setXY(663, 259);
+    toggleButtonRow3.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_OFF_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_ON_ACTION_ID));
+    add(toggleButtonRow3);
+
+    toggleButtonRow4.setXY(661, 349);
+    toggleButtonRow4.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_OFF_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_TOGGLEBUTTON_MEDIUM_ROUND_TEXT_ON_ACTION_ID));
+    add(toggleButtonRow4);
 }
 
 screenViewBase::~screenViewBase()

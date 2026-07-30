@@ -106,8 +106,15 @@ void Password_ScreenView::fun_btn_ok()
 
     if (passwordCorrect)
     {
-        showStatus("Password correct", 0, 130, 0);
-        application().gotoSet_ScreenScreenNoTransition();
+        if ((presenter != 0) && presenter->enterSettingsMode())
+        {
+            showStatus("Password correct", 0, 130, 0);
+            application().gotoSet_ScreenScreenNoTransition();
+        }
+        else
+        {
+            showStatus("No response", 200, 0, 0);
+        }
     }
     else
     {

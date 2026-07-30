@@ -1,2 +1,7 @@
 ../TouchGFX/gui/src/model/Model.cpp:11:1:Model::Model()	16	static
-../TouchGFX/gui/src/model/Model.cpp:15:6:void Model::tick()	56	static
+../TouchGFX/gui/src/model/Model.cpp:15:6:void Model::tick()	104	static
+../TouchGFX/gui/src/model/Model.cpp:53:6:bool Model::requestPowerState(uint8_t, bool)	16	static
+../TouchGFX/gui/src/model/Model.cpp:64:6:bool Model::enterSettingsMode()	16	static
+../TouchGFX/gui/src/model/Model.cpp:73:6:bool Model::exitSettingsMode()	16	static
+../TouchGFX/gui/src/model/Model.cpp:82:6:bool Model::selectSettingsDevice(uint8_t)	16	static
+../TouchGFX/gui/src/model/Model.cpp:92:6:bool Model::requestAttValue(uint8_t, uint8_t)	16	static

@@ -1,7 +1,8 @@
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:10:5:ModelListener::ModelListener()	1
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:11:13:ModelListener::~ModelListener()	1
 ../TouchGFX/gui/include/gui/model/ModelListener.hpp:11:13:virtual ModelListener::~ModelListener()	1
-../TouchGFX/gui/include/gui/model/ModelListener.hpp:19:18:virtual void ModelListener::onDataReceived(uint8_t, float, float, float, float, bool)	1
+../TouchGFX/gui/include/gui/model/ModelListener.hpp:18:18:virtual void ModelListener::onDataReceived(uint8_t, float, float, float, float, bool, bool, bool, bool, bool)	1
+../TouchGFX/gui/include/gui/model/ModelListener.hpp:29:18:virtual void ModelListener::onSettingsDataChanged(uint8_t, bool, bool, bool, uint8_t, float, uint8_t)	1
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:37:18:virtual void touchgfx::Presenter::activate()	1
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:47:18:virtual void touchgfx::Presenter::deactivate()	1
 C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.1/Projects/STM32F746G-DISCO/Applications/DynamicGraph/Middlewares/ST/touchgfx/framework/include/mvp/Presenter.hpp:52:13:touchgfx::Presenter::~Presenter()	1
@@ -10,6 +11,7 @@ C:/Users/R.K/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-TOUCHGFX/4.26.
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:4:1:screenPresenter::screenPresenter(screenView&)	1
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:9:6:virtual void screenPresenter::activate()	1
 ../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:13:6:virtual void screenPresenter::deactivate()	1
-../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:17:6:virtual void screenPresenter::onDataReceived(uint8_t, float, float, float, float, bool)	1
+../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:17:6:virtual void screenPresenter::onDataReceived(uint8_t, float, float, float, float, bool, bool, bool, bool, bool)	1
+../TouchGFX/gui/src/screen_screen/screenPresenter.cpp:40:6:bool screenPresenter::requestPowerState(uint8_t, bool)	1
 ../TouchGFX/gui/include/gui/screen_screen/screenPresenter.hpp:12:7:screenPresenter::~screenPresenter()	1
 ../TouchGFX/gui/include/gui/screen_screen/screenPresenter.hpp:12:7:virtual screenPresenter::~screenPresenter()	1

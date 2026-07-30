@@ -16,3 +16,9 @@ void Password_ScreenPresenter::deactivate()
 {
 
 }
+
+
+bool Password_ScreenPresenter::enterSettingsMode()
+{
+    return model->enterSettingsMode();
+}

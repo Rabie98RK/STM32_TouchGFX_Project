@@ -8,7 +8,9 @@
 #include <mvp/View.hpp>
 #include <gui/set_screen_screen/Set_ScreenPresenter.hpp>
 #include <touchgfx/widgets/Box.hpp>
-#include <touchgfx/widgets/ButtonWithLabel.hpp>
+#include <touchgfx/widgets/TextAreaWithWildcard.hpp>
+#include <touchgfx/widgets/BoxWithBorder.hpp>
+#include <touchgfx/widgets/TextArea.hpp>
 #include <touchgfx/containers/buttons/Buttons.hpp>
 
 class Set_ScreenViewBase : public touchgfx::View<Set_ScreenPresenter>
@@ -28,8 +30,45 @@ protected:
      */
     touchgfx::Box __background;
     touchgfx::Box box1;
-    touchgfx::ButtonWithLabel buttonWithLabel1;
+    touchgfx::TextAreaWithOneWildcard txt_ATT_que_val;
+    touchgfx::TextAreaWithOneWildcard txt_ATT_set_val;
+    touchgfx::Box box2;
+    touchgfx::BoxWithBorder boxWithBorder1;
+    touchgfx::TextArea textArea1_2_1;
+    touchgfx::TextArea textArea1_2_1_3;
+    touchgfx::TextArea textArea1_2_1_4;
+    touchgfx::TextArea textArea1_2_1_1;
+    touchgfx::TextArea textArea1_2_1_2;
     touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::ClickButtonTrigger >  >  btn_bake_s3;
+    touchgfx::Box box3;
+    touchgfx::Box box3_1;
+    touchgfx::Box box3_2;
+    touchgfx::Box box3_2_1;
+    touchgfx::Box box3_3;
+    touchgfx::TextArea textArea1;
+    touchgfx::TextAreaWithOneWildcard txt_power_1;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::ClickButtonTrigger >  >  btn_set;
+    touchgfx::TextArea textArea2;
+    touchgfx::TextAreaWithOneWildcard textArea3;
+    touchgfx::TextArea textArea4;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_amp1;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_amp4;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_amp3;
+    touchgfx::TextButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  btn_amp2;
+    touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::ClickButtonTrigger >  >  btn_inc;
+    touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::ClickButtonTrigger >  >  btn_dec;
+
+    /*
+     * Wildcard Buffers
+     */
+    static const uint16_t TXT_ATT_QUE_VAL_SIZE = 10;
+    touchgfx::Unicode::UnicodeChar txt_ATT_que_valBuffer[TXT_ATT_QUE_VAL_SIZE];
+    static const uint16_t TXT_ATT_SET_VAL_SIZE = 10;
+    touchgfx::Unicode::UnicodeChar txt_ATT_set_valBuffer[TXT_ATT_SET_VAL_SIZE];
+    static const uint16_t TXT_POWER_1_SIZE = 10;
+    touchgfx::Unicode::UnicodeChar txt_power_1Buffer[TXT_POWER_1_SIZE];
+    static const uint16_t TEXTAREA3_SIZE = 10;
+    touchgfx::Unicode::UnicodeChar textArea3Buffer[TEXTAREA3_SIZE];
 
 private:
 

@@ -2,7 +2,7 @@
 #define MODELLISTENER_HPP
 
 #include <gui/model/Model.hpp>
-#include <stdint.h> // 🟢 تم إضافة المكتبة لحل مشكلة uint8_t
+#include <stdint.h>
 
 class ModelListener
 {
@@ -15,13 +15,24 @@ public:
         model = m;
     }
 
-    // 🟢 تعريف الدالة هنا كواجهة فارغة ليتمكن الـ Model من رؤيتها واستدعائها
     virtual void onDataReceived(uint8_t row,
                                 float frequency,
                                 float power,
                                 float vswr,
                                 float temperature,
-                                bool online) {}
+                                bool online,
+                                bool powerOn,
+                                bool powerStateValid,
+                                bool controlAvailable,
+                                bool controlBusy) {}
+
+    virtual void onSettingsDataChanged(uint8_t selectedDevice,
+                                       bool busy,
+                                       bool attValid,
+                                       bool powerValid,
+                                       uint8_t attValue,
+                                       float power,
+                                       uint8_t status) {}
 
 protected:
     Model* model;

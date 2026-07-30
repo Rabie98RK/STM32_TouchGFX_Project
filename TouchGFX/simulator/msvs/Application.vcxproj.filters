@@ -718,9 +718,6 @@
     <ClInclude Include="..\..\generated\simulator\include\simulator\video\SoftwareMJPEGDecoder.hpp">
       <Filter>Header Files\generated\simulator\include\simulator\video</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\gui\include\gui\model\SSD1963GFX.h">
-      <Filter>Source Files\gui\model</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenPresenter.hpp">
       <Filter>Header Files\gui\password_screen_screen</Filter>
     </ClInclude>

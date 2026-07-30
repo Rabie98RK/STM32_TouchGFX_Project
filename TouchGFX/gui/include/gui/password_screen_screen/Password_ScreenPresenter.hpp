@@ -25,6 +25,8 @@ public:
      */
     virtual void deactivate();
 
+    bool enterSettingsMode();
+
     virtual ~Password_ScreenPresenter() {}
 
 private:

@@ -9,10 +9,11 @@
 #include <gui/screen_screen/screenPresenter.hpp>
 #include <touchgfx/widgets/Box.hpp>
 #include <touchgfx/widgets/TextArea.hpp>
-#include <touchgfx/widgets/TextAreaWithWildcard.hpp>
 #include <touchgfx/containers/buttons/Buttons.hpp>
 #include <touchgfx/widgets/canvas/Circle.hpp>
 #include <touchgfx/widgets/canvas/PainterRGB565.hpp>
+#include <touchgfx/widgets/TextAreaWithWildcard.hpp>
+#include <touchgfx/widgets/ToggleButton.hpp>
 
 class screenViewBase : public touchgfx::View<screenPresenter>
 {
@@ -32,11 +33,11 @@ protected:
     touchgfx::Box __background;
     touchgfx::Box box1;
     touchgfx::Box box2;
+    touchgfx::TextArea textArea1_2_2_1;
     touchgfx::TextArea textArea1_2_1;
     touchgfx::TextArea textArea1_2_2;
     touchgfx::TextArea textArea1_2_3;
     touchgfx::TextArea textArea1_2_4;
-    touchgfx::TextArea textArea1_2_5;
     touchgfx::TextArea textArea1_2;
     touchgfx::Box box3_6;
     touchgfx::Box box3_6_1;
@@ -62,13 +63,7 @@ protected:
     touchgfx::Box box3_6_2_3;
     touchgfx::Box box3_6_3_3;
     touchgfx::Box box3_6_4_3;
-    touchgfx::TextAreaWithOneWildcard txtFreqRow1;
-    touchgfx::TextArea textArea3_5;
-    touchgfx::TextArea textArea3_5_1;
-    touchgfx::TextArea textArea3_5_2;
-    touchgfx::TextAreaWithOneWildcard txtFreqRow3;
     touchgfx::Box box3_6_5_3;
-    touchgfx::TextArea textArea3_5_3;
     touchgfx::IconButtonStyle< touchgfx::BoxWithBorderButtonStyle< touchgfx::TouchButtonTrigger >  >  NextButton;
     touchgfx::Box box4;
     touchgfx::Box box4_1;
@@ -81,8 +76,6 @@ protected:
     touchgfx::PainterRGB565 circleStatusRow4Painter;
     touchgfx::Circle circle1_1_1;
     touchgfx::PainterRGB565 circle1_1_1Painter;
-    touchgfx::Circle circle1_1_2;
-    touchgfx::PainterRGB565 circle1_1_2Painter;
     touchgfx::Circle circle1_1_3;
     touchgfx::PainterRGB565 circle1_1_3Painter;
     touchgfx::Circle circleStatusRow3;
@@ -91,7 +84,6 @@ protected:
     touchgfx::PainterRGB565 circleStatusRow2Painter;
     touchgfx::TextArea textArea1;
     touchgfx::TextArea textArea1_3;
-    touchgfx::TextArea textArea1_4;
     touchgfx::TextAreaWithOneWildcard txtAmpRow1;
     touchgfx::TextAreaWithOneWildcard txtAmpRow4;
     touchgfx::TextAreaWithOneWildcard txtAmpRow3;
@@ -100,8 +92,6 @@ protected:
     touchgfx::TextAreaWithOneWildcard txtStaRow4;
     touchgfx::TextAreaWithOneWildcard txtStaRow3;
     touchgfx::TextAreaWithOneWildcard txtStaRow2;
-    touchgfx::TextAreaWithOneWildcard txtFreqRow4;
-    touchgfx::TextAreaWithOneWildcard txtFreqRow2;
     touchgfx::TextAreaWithOneWildcard txtTemRow1;
     touchgfx::TextArea textArea3_2_4_1;
     touchgfx::TextAreaWithOneWildcard txtTemRow4;
@@ -125,14 +115,14 @@ protected:
     touchgfx::TextAreaWithOneWildcard txtPowRow4;
     touchgfx::TextAreaWithOneWildcard txtPowRow3;
     touchgfx::TextAreaWithOneWildcard txtPowRow2;
+    touchgfx::ToggleButton toggleButtonRow1;
+    touchgfx::ToggleButton toggleButtonRow2;
+    touchgfx::ToggleButton toggleButtonRow3;
+    touchgfx::ToggleButton toggleButtonRow4;
 
     /*
      * Wildcard Buffers
      */
-    static const uint16_t TXTFREQROW1_SIZE = 10;
-    touchgfx::Unicode::UnicodeChar txtFreqRow1Buffer[TXTFREQROW1_SIZE];
-    static const uint16_t TXTFREQROW3_SIZE = 10;
-    touchgfx::Unicode::UnicodeChar txtFreqRow3Buffer[TXTFREQROW3_SIZE];
     static const uint16_t TXTAMPROW1_SIZE = 10;
     touchgfx::Unicode::UnicodeChar txtAmpRow1Buffer[TXTAMPROW1_SIZE];
     static const uint16_t TXTAMPROW4_SIZE = 10;
@@ -149,10 +139,6 @@ protected:
     touchgfx::Unicode::UnicodeChar txtStaRow3Buffer[TXTSTAROW3_SIZE];
     static const uint16_t TXTSTAROW2_SIZE = 10;
     touchgfx::Unicode::UnicodeChar txtStaRow2Buffer[TXTSTAROW2_SIZE];
-    static const uint16_t TXTFREQROW4_SIZE = 10;
-    touchgfx::Unicode::UnicodeChar txtFreqRow4Buffer[TXTFREQROW4_SIZE];
-    static const uint16_t TXTFREQROW2_SIZE = 10;
-    touchgfx::Unicode::UnicodeChar txtFreqRow2Buffer[TXTFREQROW2_SIZE];
     static const uint16_t TXTTEMROW1_SIZE = 10;
     touchgfx::Unicode::UnicodeChar txtTemRow1Buffer[TXTTEMROW1_SIZE];
     static const uint16_t TXTTEMROW4_SIZE = 10;

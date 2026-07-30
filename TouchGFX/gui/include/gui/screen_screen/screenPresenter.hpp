@@ -3,11 +3,11 @@
 
 #include <gui/model/ModelListener.hpp>
 #include <mvp/Presenter.hpp>
-#include <stdint.h> // 🟢 تم إضافة المكتبة هنا أيضاً
+#include <stdint.h>
 
 using namespace touchgfx;
 
-class screenView; // Forward declaration
+class screenView;
 
 class screenPresenter : public Presenter, public ModelListener
 {
@@ -17,13 +17,18 @@ public:
     virtual void activate();
     virtual void deactivate();
 
-    // 🟢 هذه الدالة ستقوم الآن بوراثة دورها بشكل صحيح من ModelListener
     virtual void onDataReceived(uint8_t row,
                                 float frequency,
                                 float power,
                                 float vswr,
                                 float temperature,
-                                bool online);
+                                bool online,
+                                bool powerOn,
+                                bool powerStateValid,
+                                bool controlAvailable,
+                                bool controlBusy);
+
+    bool requestPowerState(uint8_t deviceIndex, bool desiredOn);
 
 private:
     screenPresenter();

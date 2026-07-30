@@ -19,7 +19,25 @@ void screenPresenter::onDataReceived(uint8_t row,
                                      float power,
                                      float vswr,
                                      float temperature,
-                                     bool online)
+                                     bool online,
+                                     bool powerOn,
+                                     bool powerStateValid,
+                                     bool controlAvailable,
+                                     bool controlBusy)
 {
-    view.updateRowData(row, frequency, power, vswr, temperature, online);
+    view.updateRowData(row,
+                       frequency,
+                       power,
+                       vswr,
+                       temperature,
+                       online,
+                       powerOn,
+                       powerStateValid,
+                       controlAvailable,
+                       controlBusy);
+}
+
+bool screenPresenter::requestPowerState(uint8_t deviceIndex, bool desiredOn)
+{
+    return model->requestPowerState(deviceIndex, desiredOn);
 }

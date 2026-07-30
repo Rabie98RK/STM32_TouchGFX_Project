@@ -3,8 +3,8 @@
 /*********************************************************************************/
 #include <gui_generated/set_screen_screen/Set_ScreenViewBase.hpp>
 #include <touchgfx/Color.hpp>
-#include <images/BitmapDatabase.hpp>
 #include <texts/TextKeysAndLanguages.hpp>
+#include <images/BitmapDatabase.hpp>
 
 Set_ScreenViewBase::Set_ScreenViewBase() :
     flexButtonCallback(this, &Set_ScreenViewBase::flexButtonCallbackHandler)
@@ -14,15 +14,64 @@ Set_ScreenViewBase::Set_ScreenViewBase() :
     add(__background);
 
     box1.setPosition(0, 0, 800, 480);
-    box1.setColor(touchgfx::Color::getColorFromRGB(77, 97, 10));
+    box1.setColor(touchgfx::Color::getColorFromRGB(79, 196, 179));
     add(box1);
 
-    buttonWithLabel1.setXY(280, 190);
-    buttonWithLabel1.setBitmaps(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_MEDIUM_ROUNDED_NORMAL_ID), touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_REGULAR_HEIGHT_50_MEDIUM_ROUNDED_PRESSED_ID));
-    buttonWithLabel1.setLabelText(touchgfx::TypedText(T___SINGLEUSE_CZZY));
-    buttonWithLabel1.setLabelColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
-    buttonWithLabel1.setLabelColorPressed(touchgfx::Color::getColorFromRGB(255, 255, 255));
-    add(buttonWithLabel1);
+    txt_ATT_que_val.setPosition(160, 50, 160, 45);
+    txt_ATT_que_val.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    txt_ATT_que_val.setLinespacing(0);
+    Unicode::snprintf(txt_ATT_que_valBuffer, TXT_ATT_QUE_VAL_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_4MGW).getText());
+    txt_ATT_que_val.setWildcard(txt_ATT_que_valBuffer);
+    txt_ATT_que_val.setTypedText(touchgfx::TypedText(T___SINGLEUSE_EZJ9));
+    add(txt_ATT_que_val);
+
+    txt_ATT_set_val.setPosition(321, 55, 160, 60);
+    txt_ATT_set_val.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    txt_ATT_set_val.setLinespacing(0);
+    Unicode::snprintf(txt_ATT_set_valBuffer, TXT_ATT_SET_VAL_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_EWHE).getText());
+    txt_ATT_set_val.setWildcard(txt_ATT_set_valBuffer);
+    txt_ATT_set_val.setTypedText(touchgfx::TypedText(T___SINGLEUSE_39QI));
+    add(txt_ATT_set_val);
+
+    box2.setPosition(0, 0, 800, 50);
+    box2.setColor(touchgfx::Color::getColorFromRGB(214, 191, 131));
+    add(box2);
+
+    boxWithBorder1.setPosition(321, 0, 159, 50);
+    boxWithBorder1.setColor(touchgfx::Color::getColorFromRGB(169, 250, 92));
+    boxWithBorder1.setBorderColor(touchgfx::Color::getColorFromRGB(22, 138, 30));
+    boxWithBorder1.setBorderSize(5);
+    add(boxWithBorder1);
+
+    textArea1_2_1.setPosition(1, 10, 160, 30);
+    textArea1_2_1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_1.setLinespacing(0);
+    textArea1_2_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_C01U));
+    add(textArea1_2_1);
+
+    textArea1_2_1_3.setPosition(481, 10, 160, 30);
+    textArea1_2_1_3.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_1_3.setLinespacing(0);
+    textArea1_2_1_3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_AH2Y));
+    add(textArea1_2_1_3);
+
+    textArea1_2_1_4.setPosition(641, 10, 160, 30);
+    textArea1_2_1_4.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_1_4.setLinespacing(0);
+    textArea1_2_1_4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_WK7I));
+    add(textArea1_2_1_4);
+
+    textArea1_2_1_1.setPosition(320, 10, 160, 30);
+    textArea1_2_1_1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_1_1.setLinespacing(0);
+    textArea1_2_1_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_L8ZS));
+    add(textArea1_2_1_1);
+
+    textArea1_2_1_2.setPosition(160, 10, 160, 30);
+    textArea1_2_1_2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1_2_1_2.setLinespacing(0);
+    textArea1_2_1_2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_WY4Q));
+    add(textArea1_2_1_2);
 
     btn_bake_s3.setBoxWithBorderPosition(0, 0, 133, 61);
     btn_bake_s3.setBorderSize(5);
@@ -32,6 +81,121 @@ Set_ScreenViewBase::Set_ScreenViewBase() :
     btn_bake_s3.setAction(flexButtonCallback);
     btn_bake_s3.setPosition(0, 419, 133, 61);
     add(btn_bake_s3);
+
+    box3.setPosition(160, 0, 1, 419);
+    box3.setColor(touchgfx::Color::getColorFromRGB(5, 3, 3));
+    add(box3);
+
+    box3_1.setPosition(320, 0, 1, 419);
+    box3_1.setColor(touchgfx::Color::getColorFromRGB(5, 3, 3));
+    add(box3_1);
+
+    box3_2.setPosition(480, 0, 1, 419);
+    box3_2.setColor(touchgfx::Color::getColorFromRGB(5, 3, 3));
+    add(box3_2);
+
+    box3_2_1.setPosition(640, 0, 1, 419);
+    box3_2_1.setColor(touchgfx::Color::getColorFromRGB(5, 3, 3));
+    add(box3_2_1);
+
+    box3_3.setPosition(0, 419, 800, 1);
+    box3_3.setColor(touchgfx::Color::getColorFromRGB(5, 3, 3));
+    add(box3_3);
+
+    textArea1.setPosition(0, 70, 160, 30);
+    textArea1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea1.setLinespacing(0);
+    textArea1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_308Z));
+    add(textArea1);
+
+    txt_power_1.setPosition(480, 50, 160, 45);
+    txt_power_1.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    txt_power_1.setLinespacing(0);
+    Unicode::snprintf(txt_power_1Buffer, TXT_POWER_1_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_ZQJ6).getText());
+    txt_power_1.setWildcard(txt_power_1Buffer);
+    txt_power_1.setTypedText(touchgfx::TypedText(T___SINGLEUSE_TK0Y));
+    add(txt_power_1);
+
+    btn_set.setBoxWithBorderPosition(0, 0, 159, 60);
+    btn_set.setBorderSize(5);
+    btn_set.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(43, 230, 14), touchgfx::Color::getColorFromRGB(18, 204, 28), touchgfx::Color::getColorFromRGB(106, 209, 65), touchgfx::Color::getColorFromRGB(57, 204, 24));
+    btn_set.setText(TypedText(T___SINGLEUSE_9NPY));
+    btn_set.setTextPosition(3, 3, 159, 60);
+    btn_set.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_set.setPosition(641, 420, 159, 60);
+    add(btn_set);
+
+    textArea2.setPosition(161, 95, 159, 24);
+    textArea2.setColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
+    textArea2.setLinespacing(0);
+    textArea2.setTypedText(touchgfx::TypedText(T___SINGLEUSE_L5UL));
+    add(textArea2);
+
+    textArea3.setPosition(280, 435, 230, 31);
+    textArea3.setColor(touchgfx::Color::getColorFromRGB(240, 7, 7));
+    textArea3.setLinespacing(0);
+    Unicode::snprintf(textArea3Buffer, TEXTAREA3_SIZE, "%s", touchgfx::TypedText(T___SINGLEUSE_GDRZ).getText());
+    textArea3.setWildcard(textArea3Buffer);
+    textArea3.setTypedText(touchgfx::TypedText(T___SINGLEUSE_I4T4));
+    add(textArea3);
+
+    textArea4.setPosition(481, 95, 159, 24);
+    textArea4.setColor(touchgfx::Color::getColorFromRGB(16, 19, 66));
+    textArea4.setLinespacing(0);
+    textArea4.setTypedText(touchgfx::TypedText(T___SINGLEUSE_W7F8));
+    add(textArea4);
+
+    btn_amp1.setBoxWithBorderPosition(0, 0, 160, 57);
+    btn_amp1.setBorderSize(5);
+    btn_amp1.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(92, 207, 39), touchgfx::Color::getColorFromRGB(126, 232, 102), touchgfx::Color::getColorFromRGB(48, 196, 45), touchgfx::Color::getColorFromRGB(47, 194, 56));
+    btn_amp1.setText(TypedText(T___SINGLEUSE_ONI2));
+    btn_amp1.setTextPosition(0, 0, 160, 57);
+    btn_amp1.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_amp1.setPosition(641, 60, 160, 57);
+    add(btn_amp1);
+
+    btn_amp4.setBoxWithBorderPosition(0, 0, 160, 57);
+    btn_amp4.setBorderSize(5);
+    btn_amp4.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(92, 207, 39), touchgfx::Color::getColorFromRGB(126, 232, 102), touchgfx::Color::getColorFromRGB(48, 196, 45), touchgfx::Color::getColorFromRGB(47, 194, 56));
+    btn_amp4.setText(TypedText(T___SINGLEUSE_E9C4));
+    btn_amp4.setTextPosition(0, 0, 160, 57);
+    btn_amp4.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_amp4.setPosition(640, 315, 160, 57);
+    add(btn_amp4);
+
+    btn_amp3.setBoxWithBorderPosition(0, 0, 160, 57);
+    btn_amp3.setBorderSize(5);
+    btn_amp3.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(92, 207, 39), touchgfx::Color::getColorFromRGB(126, 232, 102), touchgfx::Color::getColorFromRGB(48, 196, 45), touchgfx::Color::getColorFromRGB(47, 194, 56));
+    btn_amp3.setText(TypedText(T___SINGLEUSE_HN34));
+    btn_amp3.setTextPosition(0, 0, 160, 57);
+    btn_amp3.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_amp3.setPosition(640, 230, 160, 57);
+    add(btn_amp3);
+
+    btn_amp2.setBoxWithBorderPosition(0, 0, 160, 57);
+    btn_amp2.setBorderSize(5);
+    btn_amp2.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(92, 207, 39), touchgfx::Color::getColorFromRGB(126, 232, 102), touchgfx::Color::getColorFromRGB(48, 196, 45), touchgfx::Color::getColorFromRGB(47, 194, 56));
+    btn_amp2.setText(TypedText(T___SINGLEUSE_8243));
+    btn_amp2.setTextPosition(0, 0, 160, 57);
+    btn_amp2.setTextColors(touchgfx::Color::getColorFromRGB(10, 10, 10), touchgfx::Color::getColorFromRGB(10, 10, 10));
+    btn_amp2.setPosition(640, 145, 160, 57);
+    add(btn_amp2);
+
+    btn_inc.setBoxWithBorderPosition(0, 0, 65, 61);
+    btn_inc.setBorderSize(5);
+    btn_inc.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(0, 102, 153), touchgfx::Color::getColorFromRGB(0, 153, 204), touchgfx::Color::getColorFromRGB(0, 51, 102), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn_inc.setIconBitmaps(Bitmap(BITMAP_ICON_THEME_IMAGES_HARDWARE_KEYBOARD_ARROW_RIGHT_50_50_E8F6FB_SVG_ID), Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DONE_50_50_E8F6FB_SVG_ID));
+    btn_inc.setIconXY(8, 6);
+    btn_inc.setPosition(510, 419, 65, 61);
+    add(btn_inc);
+
+    btn_dec.setBoxWithBorderPosition(0, 0, 65, 61);
+    btn_dec.setBorderSize(5);
+    btn_dec.setBoxWithBorderColors(touchgfx::Color::getColorFromRGB(0, 102, 153), touchgfx::Color::getColorFromRGB(0, 153, 204), touchgfx::Color::getColorFromRGB(0, 51, 102), touchgfx::Color::getColorFromRGB(51, 102, 153));
+    btn_dec.setIconBitmaps(Bitmap(BITMAP_ICON_THEME_IMAGES_HARDWARE_KEYBOARD_ARROW_LEFT_50_50_E8F6FB_SVG_ID), Bitmap(BITMAP_ICON_THEME_IMAGES_ACTION_DONE_50_50_E8F6FB_SVG_ID));
+    btn_dec.setIconXY(8, 6);
+    btn_dec.setPosition(208, 420, 65, 61);
+    add(btn_dec);
 }
 
 Set_ScreenViewBase::~Set_ScreenViewBase()

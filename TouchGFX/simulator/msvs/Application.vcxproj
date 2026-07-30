@@ -183,7 +183,6 @@
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\screen_screen\screenViewBase.hpp"/>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\common\SimConstants.hpp"/>
     <ClInclude Include="..\..\generated\simulator\include\simulator\video\SoftwareMJPEGDecoder.hpp"/>
-    <ClInclude Include="..\..\gui\include\gui\model\SSD1963GFX.h"/>
     <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenPresenter.hpp"/>
     <ClInclude Include="..\..\gui\include\gui\password_screen_screen\Password_ScreenView.hpp"/>
     <ClInclude Include="..\..\generated\gui_generated\include\gui_generated\password_screen_screen\Password_ScreenViewBase.hpp"/>
